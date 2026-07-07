@@ -1,0 +1,37 @@
+{
+  "entries": [
+    {
+      "report_date": "2026-07-07",
+      "sent_at": "2026-07-07T15:25:24+0800",
+      "title": "AI 情报早报 | 2026-07-07",
+      "fingerprints": [
+        "a near-autonomous ai chemist improves a challenging reaction in medicinal chemistry",
+        "ars-technica",
+        "from materials simulation to experimental astronomy, new nvidia ai software unlocks scientific discoveries",
+        "google-deepmind",
+        "https://arstechnica.com/gadgets/2026/06/openai-and-broadcom-announce-chip-designed-for-llm-inference-at-scale",
+        "https://blogs.nvidia.com/blog/ai-for-science-software-cuda",
+        "https://blogs.nvidia.com/blog/nairr-scientific-research-ai-infrastructure",
+        "https://deepmind.google/blog/introducing-computer-use-in-gemini-3-5-flash",
+        "https://deepmind.google/blog/investing-in-multi-agent-ai-safety-research",
+        "https://huggingface.co/blog/is-it-agentic-enough",
+        "https://huggingface.co/blog/openenv-agentic-rl",
+        "https://openai.com/index/ai-chemist-improves-reaction",
+        "https://openai.com/index/openai-broadcom-jalapeno-inference-chip",
+        "https://openai.com/index/patch-the-planet",
+        "https://openai.com/index/samsung-electronics-chatgpt-codex-deployment",
+        "huggingface",
+        "introducing computer use in gemini 3.5 flash",
+        "investing in multi-agent ai safety research",
+        "is it agentic enough",
+        "nairr science program reshapes scientific research, powered by nvidia ai infrastructure",
+        "nvidia",
+        "openai",
+        "openai and broadcom unveil llm-optimized inference chip",
+        "patch the planet: a daybreak initiative to support open source maintainers",
+        "samsung electronics brings chatgpt and codex to employees",
+        "the open source community is backing openenv for agentic rl"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,214 @@
+{
+  "report_date": "2026-07-07",
+  "archived_at": "2026-07-07T15:32:05+0800",
+  "source_output_dir": "/Users/eduardogan/Downloads/Newsagent-newsagent-full-project 4/data/output",
+  "archive_dir": "/Users/eduardogan/Downloads/Newsagent-newsagent-full-project 4/data/archive/2026-07-07",
+  "file_count": 41,
+  "files": [
+    {
+      "path": "daily_report.md",
+      "bytes": 11247,
+      "mtime": 1783408962
+    },
+    {
+      "path": "daily_report_debug.md",
+      "bytes": 12415,
+      "mtime": 1783408962
+    },
+    {
+      "path": "feishu_card_dry_run.json",
+      "bytes": 16337,
+      "mtime": 1783409110
+    },
+    {
+      "path": "feishu_news_image_keys.json",
+      "bytes": 3631,
+      "mtime": 1783409094
+    },
+    {
+      "path": "feishu_image_key.txt",
+      "bytes": 49,
+      "mtime": 1783271678
+    },
+    {
+      "path": "enriched_events.json",
+      "bytes": 552022,
+      "mtime": 1783408962
+    },
+    {
+      "path": "evidence_events.json",
+      "bytes": 91486,
+      "mtime": 1783408962
+    },
+    {
+      "path": "report_candidates.json",
+      "bytes": 46645,
+      "mtime": 1783408962
+    },
+    {
+      "path": "review_candidates.json",
+      "bytes": 3,
+      "mtime": 1783408962
+    },
+    {
+      "path": "pushed_news_history.json",
+      "bytes": 1888,
+      "mtime": 1783409124
+    },
+    {
+      "path": "daily_report_cover.html",
+      "bytes": 3160,
+      "mtime": 1783271070
+    },
+    {
+      "path": "daily_report_cover.png",
+      "bytes": 643090,
+      "mtime": 1783271137
+    },
+    {
+      "path": "news_images/html/deep-01.html",
+      "bytes": 7971,
+      "mtime": 1783409037
+    },
+    {
+      "path": "news_images/html/deep-02.html",
+      "bytes": 8671,
+      "mtime": 1783409042
+    },
+    {
+      "path": "news_images/html/middle-01.html",
+      "bytes": 7980,
+      "mtime": 1783409035
+    },
+    {
+      "path": "news_images/html/middle-02.html",
+      "bytes": 7987,
+      "mtime": 1783409035
+    },
+    {
+      "path": "news_images/html/middle-03.html",
+      "bytes": 8648,
+      "mtime": 1783409036
+    },
+    {
+      "path": "news_images/html/shallow-01.html",
+      "bytes": 7968,
+      "mtime": 1783409031
+    },
+    {
+      "path": "news_images/html/shallow-02.html",
+      "bytes": 7951,
+      "mtime": 1783409031
+    },
+    {
+      "path": "news_images/html/shallow-03.html",
+      "bytes": 7955,
+      "mtime": 1783409032
+    },
+    {
+      "path": "news_images/html/shallow-04.html",
+      "bytes": 7932,
+      "mtime": 1783409033
+    },
+    {
+      "path": "news_images/html/shallow-05.html",
+      "bytes": 7852,
+      "mtime": 1783409034
+    },
+    {
+      "path": "news_images/manifest.json",
+      "bytes": 4326,
+      "mtime": 1783409042
+    },
+    {
+      "path": "news_images/png/deep-01.png",
+      "bytes": 347467,
+      "mtime": 1783409064
+    },
+    {
+      "path": "news_images/png/deep-02.png",
+      "bytes": 312650,
+      "mtime": 1783409064
+    },
+    {
+      "path": "news_images/png/middle-01.png",
+      "bytes": 526779,
+      "mtime": 1783409064
+    },
+    {
+      "path": "news_images/png/middle-02.png",
+      "bytes": 291456,
+      "mtime": 1783409064
+    },
+    {
+      "path": "news_images/png/middle-03.png",
+      "bytes": 306370,
+      "mtime": 1783409064
+    },
+    {
+      "path": "news_images/png/shallow-01.png",
+      "bytes": 380097,
+      "mtime": 1783409063
+    },
+    {
+      "path": "news_images/png/shallow-02.png",
+      "bytes": 511741,
+      "mtime": 1783409063
+    },
+    {
+      "path": "news_images/png/shallow-03.png",
+      "bytes": 323211,
+      "mtime": 1783409063
+    },
+    {
+      "path": "news_images/png/shallow-04.png",
+      "bytes": 400519,
+      "mtime": 1783409063
+    },
+    {
+      "path": "news_images/png/shallow-05.png",
+      "bytes": 334648,
+      "mtime": 1783409063
+    },
+    {
+      "path": "news_images/source_images/05b634b5de80afe3.png",
+      "bytes": 1452793,
+      "mtime": 1783323407
+    },
+    {
+      "path": "news_images/source_images/0b940b7eeba2d59c.png",
+      "bytes": 652634,
+      "mtime": 1783323447
+    },
+    {
+      "path": "news_images/source_images/3efd0aaad808fa4d.png",
+      "bytes": 217059,
+      "mtime": 1783323441
+    },
+    {
+      "path": "news_images/source_images/456934c0948a7078.jpg",
+      "bytes": 419413,
+      "mtime": 1783323409
+    },
+    {
+      "path": "news_images/source_images/4cf0a85abf3b00cc.png",
+      "bytes": 909373,
+      "mtime": 1783323430
+    },
+    {
+      "path": "news_images/source_images/5142255556a1fb7a.png",
+      "bytes": 1594299,
+      "mtime": 1783323423
+    },
+    {
+      "path": "news_images/source_images/76ccfa24a9164792.png",
+      "bytes": 1133725,
+      "mtime": 1783323440
+    },
+    {
+      "path": "news_images/source_images/8f63c4d191542aea.png",
+      "bytes": 524800,
+      "mtime": 1783323412
+    }
+  ]
+}

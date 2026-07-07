@@ -1,0 +1,1068 @@
+{
+  "top_news": [
+    {
+      "event_id": "evt_20260626_0002",
+      "title": "OpenAI and Broadcom unveil LLM-optimized inference chip",
+      "one_sentence": "原文回溯显示，OpenAI and Broadcom unveil LLM-optimized inference chip。系统已读取 2 个原始来源（arstechnica.com、openai.com），相关页面指向同一事件，证据强度为较强。这条信息可作为今日 AI 行业动态的有效线索，适合进入团队情报池。",
+      "why_important": "这条信息与 AI 行业动态相关，适合进入团队情报池继续观察。",
+      "content_layer": "news",
+      "topic": "unknown",
+      "normalized_event_type": "unknown",
+      "entities": [],
+      "platforms": [
+        "ars-technica",
+        "openai"
+      ],
+      "member_count": 2,
+      "source_news_ids": [
+        1,
+        188
+      ],
+      "source_items": [
+        {
+          "platform": "openai",
+          "title": "OpenAI and Broadcom unveil LLM-optimized inference chip",
+          "url": "https://openai.com/index/openai-broadcom-jalapeno-inference-chip",
+          "pubtime": "2026-06-24T06:00:00+00:00",
+          "authors": [],
+          "scrape_date": "2026-06-26T15:30:09+08:00",
+          "source_news_id": 1,
+          "classification_decision": null,
+          "classification_reason": null
+        },
+        {
+          "platform": "ars-technica",
+          "title": "OpenAI and Broadcom announce chip designed for LLM inference at scale",
+          "url": "https://arstechnica.com/gadgets/2026/06/openai-and-broadcom-announce-chip-designed-for-llm-inference-at-scale/",
+          "pubtime": "2026-06-24T22:28:18+00:00",
+          "authors": [],
+          "scrape_date": "2026-06-26T15:30:09+08:00",
+          "source_news_id": 188,
+          "classification_decision": null,
+          "classification_reason": null
+        }
+      ],
+      "latest_pubtime": "2026-06-24T22:28:18+00:00",
+      "confidence": 0.9766,
+      "importance_score": 59.0,
+      "source_score": 100.0,
+      "freshness_score": 34.0,
+      "relevance_score": 98.0,
+      "actionability_score": 58.0,
+      "novelty_score": 77.0,
+      "risk_penalty": 0.0,
+      "final_score": 71.0,
+      "score_reason": "impact=59, source=100, freshness=34, relevance=98, actionability=58, novelty=77, risk_penalty=0, focus=ai_compute_chip",
+      "verify_status": "verified",
+      "verify_reason": "包含官方来源。",
+      "text_quality": "ok",
+      "report_section": "top_news",
+      "should_include_report": true,
+      "report_reason": "达到重点新闻阈值，并通过类型、实体和来源多样性控制。",
+      "report_tags": [
+        "news",
+        "novel",
+        "strong_source",
+        "top_news",
+        "unknown",
+        "verified"
+      ],
+      "section_scores": {
+        "top_news": 72.68,
+        "insight": 81.34,
+        "deep_asset": 78.42,
+        "watchlist": 61.36
+      },
+      "evidence_summary": {
+        "canonical_claim": "OpenAI更新AI 动态，重点涉及推理与算力。",
+        "key_facts": [
+          "OpenAI and Broadcom unveil LLM-optimized inference chip | OpenAI Skip to main content Research Products Business Developers Company Foundation (opens in a new window) Log in Try ChatGPT (opens in a new window) Research Products Business Developers Company Foundation (opens in a new window) Try ChatGPT (opens in a new w",
+          "OpenAI designed the chip from scratch around its deep understanding of LLM fundamentals, informed by its roadmap of models, kernels, serving systems, and product needs, with partners Broadcom and Celestica, helping industrialize the platform through chip implementation, board, rack system integration, high-performance ",
+          "OpenAI and Broadcom announce chip designed for LLM inference at scale - Ars Technica Skip to content Ars Technica home Sections Forum Subscribe Search AI Biz & IT Cars Culture Gaming Health Policy Science Security Space Tech Feature Reviews AI Biz & IT Cars Culture Gaming Health Policy Science Security Space Tech Forum",
+          "Credit: OpenAI Text settings Story text Size Small Standard Large Width Standard Wide Links Standard Orange * Subscribers only Learn more Minimize to nav OpenAI, the company behind ChatGPT and Codex and the models those tools use, and Broadcom, an established silicon supplier, have announced a new chip, called Jalapeño"
+        ],
+        "domains": [
+          "arstechnica.com",
+          "openai.com"
+        ],
+        "source_agreement": "multi_source",
+        "evidence_strength": "strong",
+        "mismatch_flags": [],
+        "needs_review": false,
+        "fetched_source_count": 2,
+        "requested_source_count": 2,
+        "duplicate_key": {
+          "main_entity": "",
+          "event_type": "unknown",
+          "title_key": "broadcom chip inference llm-optimized openai unveil"
+        },
+        "authors": [
+          "Samuel Axon"
+        ],
+        "institutions": [
+          "OpenAI",
+          "Ars Technica"
+        ],
+        "published_at": "2026-06-24T22:28:18+00:00",
+        "brief": "原文回溯显示，OpenAI and Broadcom unveil LLM-optimized inference chip。系统已读取 2 个原始来源（arstechnica.com、openai.com），相关页面指向同一事件，证据强度为较强。这条信息可作为今日 AI 行业动态的有效线索，适合进入团队情报池。"
+      },
+      "warnings": [],
+      "original_event": {
+        "event_id": "evt_20260626_0002",
+        "event_label": "OpenAI and Broadcom unveil LLM-optimized inference chip",
+        "member_count": 2,
+        "platforms": [
+          "ars-technica",
+          "openai"
+        ],
+        "latest_pubtime": "2026-06-24T22:28:18+00:00",
+        "representative_titles": [
+          "OpenAI and Broadcom unveil LLM-optimized inference chip",
+          "OpenAI and Broadcom announce chip designed for LLM inference at scale"
+        ],
+        "confidence": 0.9766
+      }
+    },
+    {
+      "event_id": "evt_20260626_0048",
+      "title": "From Materials Simulation to Experimental Astronomy, New NVIDIA AI Software Unlocks Scientific Discoveries",
+      "one_sentence": "原文回溯显示，From Materials Simulation to Experimental Astronomy, New NVIDIA AI Software Unlocks Scientific Discoveries。系统已读取原始来源（blogs.nvidia.com），可作为该事件的直接依据，证据强度为较强。这条信息可作为今日 AI 行业动态的有效线索，适合进入团队情报池。",
+      "why_important": "这条信息与 AI 行业动态相关，适合进入团队情报池继续观察。",
+      "content_layer": "insight",
+      "topic": "unknown",
+      "normalized_event_type": "unknown",
+      "entities": [],
+      "platforms": [
+        "nvidia"
+      ],
+      "member_count": 1,
+      "source_news_ids": [
+        47
+      ],
+      "source_items": [
+        {
+          "platform": "nvidia",
+          "title": "From Materials Simulation to Experimental Astronomy, New NVIDIA AI Software Unlocks Scientific Discoveries",
+          "url": "https://blogs.nvidia.com/blog/ai-for-science-software-cuda/",
+          "pubtime": "2026-06-22T13:00:20+00:00",
+          "authors": [],
+          "scrape_date": "2026-06-26T15:30:09+08:00",
+          "source_news_id": 47,
+          "classification_decision": null,
+          "classification_reason": null
+        }
+      ],
+      "latest_pubtime": "2026-06-22T13:00:20+00:00",
+      "confidence": 1.0,
+      "importance_score": 53.0,
+      "source_score": 88.0,
+      "freshness_score": 34.0,
+      "relevance_score": 98.0,
+      "actionability_score": 58.0,
+      "novelty_score": 77.0,
+      "risk_penalty": 0.0,
+      "final_score": 66.8,
+      "score_reason": "impact=53, source=88, freshness=34, relevance=98, actionability=58, novelty=77, risk_penalty=0, focus=ai_compute_chip",
+      "verify_status": "verified",
+      "verify_reason": "包含官方来源。",
+      "text_quality": "ok",
+      "report_section": "top_news",
+      "should_include_report": true,
+      "report_reason": "达到重点新闻阈值，并通过类型、实体和来源多样性控制。",
+      "report_tags": [
+        "asset_candidate",
+        "insight",
+        "novel",
+        "single_platform",
+        "strong_source",
+        "top_news",
+        "unknown",
+        "verified"
+      ],
+      "section_scores": {
+        "top_news": 67.64,
+        "insight": 78.22,
+        "deep_asset": 75.66,
+        "watchlist": 59.32
+      },
+      "evidence_summary": {
+        "canonical_claim": "From Materials Simulation更新AI 动态。",
+        "key_facts": [
+          "From Materials Simulation to Experimental Astronomy, New NVIDIA AI Software Unlocks Scientific Discoveries | NVIDIA Blog Skip to content From Materials Simulation to Experimental Astronomy, New NVIDIA AI Software Unlocks Scientific Discoveries NVIDIA CUDA-X libraries, microservices and reference code accelerate AI for ",
+          "How Lila Sciences Runs the Scientific Method Nonstop With NVIDIA ALCHEMI Lila Sciences — which is building a scientific superintelligence platform and autonomous lab for life sciences, chemistry and materials science — collaborated with NVIDIA on a high-fidelity magnet simulation using ALCHEMI, demoed at NVIDIA GTC San"
+        ],
+        "domains": [
+          "blogs.nvidia.com"
+        ],
+        "source_agreement": "single_source",
+        "evidence_strength": "strong",
+        "mismatch_flags": [],
+        "needs_review": false,
+        "fetched_source_count": 1,
+        "requested_source_count": 1,
+        "duplicate_key": {
+          "main_entity": "",
+          "event_type": "unknown",
+          "title_key": "astronomy discoveries experimental from materials nvidia scientific simulation"
+        },
+        "authors": [
+          "Chris Porter"
+        ],
+        "institutions": [
+          "NVIDIA Blog"
+        ],
+        "published_at": "2026-06-22T13:00:20+00:00",
+        "brief": "原文回溯显示，From Materials Simulation to Experimental Astronomy, New NVIDIA AI Software Unlocks Scientific Discoveries。系统已读取原始来源（blogs.nvidia.com），可作为该事件的直接依据，证据强度为较强。这条信息可作为今日 AI 行业动态的有效线索，适合进入团队情报池。"
+      },
+      "warnings": [],
+      "original_event": {
+        "event_id": "evt_20260626_0048",
+        "event_label": "From Materials Simulation to Experimental Astronomy, New NVIDIA AI Software Unlocks Scientific Discoveries",
+        "member_count": 1,
+        "platforms": [
+          "nvidia"
+        ],
+        "latest_pubtime": "2026-06-22T13:00:20+00:00",
+        "representative_titles": [
+          "From Materials Simulation to Experimental Astronomy, New NVIDIA AI Software Unlocks Scientific Discoveries"
+        ],
+        "confidence": 1.0
+      }
+    },
+    {
+      "event_id": "evt_20260626_0013",
+      "title": "A near-autonomous AI chemist improves a challenging reaction in medicinal chemistry",
+      "one_sentence": "原文回溯显示，A near-autonomous AI chemist improves a challenging reaction in medicinal chemistry。系统已读取原始来源（openai.com），可作为该事件的直接依据，证据强度为较强。这条信息可作为今日 AI 行业动态的有效线索，适合进入团队情报池。",
+      "why_important": "这条信息与 AI 行业动态相关，适合进入团队情报池继续观察。",
+      "content_layer": "news",
+      "topic": "unknown",
+      "normalized_event_type": "unknown",
+      "entities": [],
+      "platforms": [
+        "openai"
+      ],
+      "member_count": 1,
+      "source_news_ids": [
+        12
+      ],
+      "source_items": [
+        {
+          "platform": "openai",
+          "title": "A near-autonomous AI chemist improves a challenging reaction in medicinal chemistry",
+          "url": "https://openai.com/index/ai-chemist-improves-reaction",
+          "pubtime": "2026-06-17T10:00:00+00:00",
+          "authors": [],
+          "scrape_date": "2026-06-26T15:30:09+08:00",
+          "source_news_id": 12,
+          "classification_decision": null,
+          "classification_reason": null
+        }
+      ],
+      "latest_pubtime": "2026-06-17T10:00:00+00:00",
+      "confidence": 1.0,
+      "importance_score": 53.0,
+      "source_score": 88.0,
+      "freshness_score": 34.0,
+      "relevance_score": 100.0,
+      "actionability_score": 57.0,
+      "novelty_score": 63.0,
+      "risk_penalty": 0.0,
+      "final_score": 65.6,
+      "score_reason": "impact=53, source=88, freshness=34, relevance=100, actionability=57, novelty=63, risk_penalty=0, focus=ai_biomedicine",
+      "verify_status": "verified",
+      "verify_reason": "包含官方来源。",
+      "text_quality": "ok",
+      "report_section": "top_news",
+      "should_include_report": true,
+      "report_reason": "达到重点新闻阈值，并通过类型、实体和来源多样性控制。",
+      "report_tags": [
+        "news",
+        "single_platform",
+        "strong_source",
+        "top_news",
+        "unknown",
+        "verified"
+      ],
+      "section_scores": {
+        "top_news": 66.72,
+        "insight": 74.5,
+        "deep_asset": 72.24,
+        "watchlist": 56.84
+      },
+      "evidence_summary": {
+        "canonical_claim": "A更新AI 动态。",
+        "key_facts": [
+          "A near-autonomous AI chemist improves a challenging reaction in medicinal chemistry | OpenAI Skip to main content Research Products Business Developers Company Foundation (opens in a new window) Log in Try ChatGPT (opens in a new window) Research Products Business Developers Company Foundation (opens in a new window) T",
+          "Starting from the open-ended goal of improving Chan–Lam coupling for process chemistry, GPT‑5.4 independently identified primary sulfonamides as a challenging, high-value substrate class and suggested that mild oxidants, including TEMPO, could improve the reaction."
+        ],
+        "domains": [
+          "openai.com"
+        ],
+        "source_agreement": "single_source",
+        "evidence_strength": "strong",
+        "mismatch_flags": [],
+        "needs_review": false,
+        "fetched_source_count": 1,
+        "requested_source_count": 1,
+        "duplicate_key": {
+          "main_entity": "",
+          "event_type": "unknown",
+          "title_key": "challenging chemist chemistry improves medicinal near-autonomous reaction"
+        },
+        "authors": [],
+        "institutions": [
+          "OpenAI"
+        ],
+        "published_at": null,
+        "brief": "原文回溯显示，A near-autonomous AI chemist improves a challenging reaction in medicinal chemistry。系统已读取原始来源（openai.com），可作为该事件的直接依据，证据强度为较强。这条信息可作为今日 AI 行业动态的有效线索，适合进入团队情报池。"
+      },
+      "warnings": [],
+      "original_event": {
+        "event_id": "evt_20260626_0013",
+        "event_label": "A near-autonomous AI chemist improves a challenging reaction in medicinal chemistry",
+        "member_count": 1,
+        "platforms": [
+          "openai"
+        ],
+        "latest_pubtime": "2026-06-17T10:00:00+00:00",
+        "representative_titles": [
+          "A near-autonomous AI chemist improves a challenging reaction in medicinal chemistry"
+        ],
+        "confidence": 1.0
+      }
+    },
+    {
+      "event_id": "evt_20260626_0009",
+      "title": "Samsung Electronics brings ChatGPT and Codex to employees",
+      "one_sentence": "原文回溯显示，Samsung Electronics brings ChatGPT and Codex to employees。系统已读取原始来源（openai.com），可作为该事件的直接依据，证据强度为较强。这条信息可作为今日 AI 行业动态的有效线索，适合进入团队情报池。",
+      "why_important": "这条信息与 AI 行业动态相关，适合进入团队情报池继续观察。",
+      "content_layer": "news",
+      "topic": "unknown",
+      "normalized_event_type": "unknown",
+      "entities": [],
+      "platforms": [
+        "openai"
+      ],
+      "member_count": 1,
+      "source_news_ids": [
+        8
+      ],
+      "source_items": [
+        {
+          "platform": "openai",
+          "title": "Samsung Electronics brings ChatGPT and Codex to employees",
+          "url": "https://openai.com/index/samsung-electronics-chatgpt-codex-deployment",
+          "pubtime": "2026-06-21T23:00:00+00:00",
+          "authors": [],
+          "scrape_date": "2026-06-26T15:30:09+08:00",
+          "source_news_id": 8,
+          "classification_decision": null,
+          "classification_reason": null
+        }
+      ],
+      "latest_pubtime": "2026-06-21T23:00:00+00:00",
+      "confidence": 1.0,
+      "importance_score": 53.0,
+      "source_score": 88.0,
+      "freshness_score": 34.0,
+      "relevance_score": 98.0,
+      "actionability_score": 58.0,
+      "novelty_score": 61.0,
+      "risk_penalty": 0.0,
+      "final_score": 65.2,
+      "score_reason": "impact=53, source=88, freshness=34, relevance=98, actionability=58, novelty=61, risk_penalty=0, focus=ai_compute_chip",
+      "verify_status": "verified",
+      "verify_reason": "包含官方来源。",
+      "text_quality": "ok",
+      "report_section": "top_news",
+      "should_include_report": true,
+      "report_reason": "达到重点新闻阈值，并通过类型、实体和来源多样性控制。",
+      "report_tags": [
+        "news",
+        "single_platform",
+        "strong_source",
+        "top_news",
+        "unknown",
+        "verified"
+      ],
+      "section_scores": {
+        "top_news": 66.36,
+        "insight": 73.42,
+        "deep_asset": 71.82,
+        "watchlist": 56.44
+      },
+      "evidence_summary": {
+        "canonical_claim": "Samsung Electronics更新AI 动态，重点涉及AI 编程。",
+        "key_facts": [
+          "Samsung Electronics brings ChatGPT and Codex to employees | OpenAI Skip to main content Research Products Business Developers Company Foundation (opens in a new window) Log in Try ChatGPT (opens in a new window) Research Products Business Developers Company Foundation (opens in a new window) Try ChatGPT (opens in a new",
+          "Loading… Share ChatGPT Enterprise and Codex available to all Samsung Electronics employees in Korea and all Device eXperience (DX) employees worldwide Samsung’s global deployment is one of OpenAI’s largest enterprise launches ever Samsung Electronics to use ChatGPT and Codex across its operations, from R&D and manufact"
+        ],
+        "domains": [
+          "openai.com"
+        ],
+        "source_agreement": "single_source",
+        "evidence_strength": "strong",
+        "mismatch_flags": [],
+        "needs_review": false,
+        "fetched_source_count": 1,
+        "requested_source_count": 1,
+        "duplicate_key": {
+          "main_entity": "",
+          "event_type": "unknown",
+          "title_key": "brings chatgpt codex electronics employees samsung"
+        },
+        "authors": [],
+        "institutions": [
+          "OpenAI"
+        ],
+        "published_at": null,
+        "brief": "原文回溯显示，Samsung Electronics brings ChatGPT and Codex to employees。系统已读取原始来源（openai.com），可作为该事件的直接依据，证据强度为较强。这条信息可作为今日 AI 行业动态的有效线索，适合进入团队情报池。"
+      },
+      "warnings": [],
+      "original_event": {
+        "event_id": "evt_20260626_0009",
+        "event_label": "Samsung Electronics brings ChatGPT and Codex to employees",
+        "member_count": 1,
+        "platforms": [
+          "openai"
+        ],
+        "latest_pubtime": "2026-06-21T23:00:00+00:00",
+        "representative_titles": [
+          "Samsung Electronics brings ChatGPT and Codex to employees"
+        ],
+        "confidence": 1.0
+      }
+    },
+    {
+      "event_id": "evt_20260626_0021",
+      "title": "Introducing computer use in Gemini 3.5 Flash",
+      "one_sentence": "原文回溯显示，Introducing computer use in Gemini 3.5 Flash。系统已读取原始来源（deepmind.google），可作为该事件的直接依据，证据强度为较强。这条信息可作为今日 AI 行业动态的有效线索，适合进入团队情报池。",
+      "why_important": "这条信息与 AI 行业动态相关，适合进入团队情报池继续观察。",
+      "content_layer": "news",
+      "topic": "unknown",
+      "normalized_event_type": "unknown",
+      "entities": [],
+      "platforms": [
+        "google-deepmind"
+      ],
+      "member_count": 1,
+      "source_news_ids": [
+        20
+      ],
+      "source_items": [
+        {
+          "platform": "google-deepmind",
+          "title": "Introducing computer use in Gemini 3.5 Flash",
+          "url": "https://deepmind.google/blog/introducing-computer-use-in-gemini-3-5-flash/",
+          "pubtime": "2026-06-24T16:30:01+00:00",
+          "authors": [],
+          "scrape_date": "2026-06-26T15:30:09+08:00",
+          "source_news_id": 20,
+          "classification_decision": null,
+          "classification_reason": null
+        }
+      ],
+      "latest_pubtime": "2026-06-24T16:30:01+00:00",
+      "confidence": 1.0,
+      "importance_score": 53.0,
+      "source_score": 88.0,
+      "freshness_score": 34.0,
+      "relevance_score": 98.0,
+      "actionability_score": 58.0,
+      "novelty_score": 61.0,
+      "risk_penalty": 0.0,
+      "final_score": 65.2,
+      "score_reason": "impact=53, source=88, freshness=34, relevance=98, actionability=58, novelty=61, risk_penalty=0, focus=ai_compute_chip",
+      "verify_status": "verified",
+      "verify_reason": "包含官方来源。",
+      "text_quality": "ok",
+      "report_section": "top_news",
+      "should_include_report": true,
+      "report_reason": "达到重点新闻阈值，并通过类型、实体和来源多样性控制。",
+      "report_tags": [
+        "news",
+        "single_platform",
+        "strong_source",
+        "top_news",
+        "unknown",
+        "verified"
+      ],
+      "section_scores": {
+        "top_news": 66.36,
+        "insight": 73.42,
+        "deep_asset": 71.82,
+        "watchlist": 56.44
+      },
+      "evidence_summary": {
+        "canonical_claim": "Introducing推出AI 动态。",
+        "key_facts": [
+          "Introducing computer use in Gemini 3.5 Flash Skip to main content The Keyword Introducing computer use in Gemini 3.5 Flash Share x.com Facebook LinkedIn Mail Copy link Home Innovation & AI Innovation & AI Models & Research Google DeepMind Google Research Google Labs Gemini models Quantum computing See all Products Deve",
+          "Generative AI is experimental [[duration]] minutes Voice Speed Voice Speed 0.75X 1X 1.5X 2X Computer use is now a built-in tool supported in Gemini 3.5 Flash, delivering our best performance yet for agentic computer use tasks."
+        ],
+        "domains": [
+          "deepmind.google"
+        ],
+        "source_agreement": "single_source",
+        "evidence_strength": "strong",
+        "mismatch_flags": [],
+        "needs_review": false,
+        "fetched_source_count": 1,
+        "requested_source_count": 1,
+        "duplicate_key": {
+          "main_entity": "",
+          "event_type": "unknown",
+          "title_key": "computer flash gemini introducing"
+        },
+        "authors": [
+          "Mateo Quiros"
+        ],
+        "institutions": [
+          "Google"
+        ],
+        "published_at": "2026-06-24",
+        "brief": "原文回溯显示，Introducing computer use in Gemini 3.5 Flash。系统已读取原始来源（deepmind.google），可作为该事件的直接依据，证据强度为较强。这条信息可作为今日 AI 行业动态的有效线索，适合进入团队情报池。"
+      },
+      "warnings": [],
+      "original_event": {
+        "event_id": "evt_20260626_0021",
+        "event_label": "Introducing computer use in Gemini 3.5 Flash",
+        "member_count": 1,
+        "platforms": [
+          "google-deepmind"
+        ],
+        "latest_pubtime": "2026-06-24T16:30:01+00:00",
+        "representative_titles": [
+          "Introducing computer use in Gemini 3.5 Flash"
+        ],
+        "confidence": 1.0
+      }
+    }
+  ],
+  "insight": [
+    {
+      "event_id": "evt_20260626_0047",
+      "title": "NAIRR Science Program Reshapes Scientific Research, Powered by NVIDIA AI Infrastructure",
+      "one_sentence": "原文回溯显示，NAIRR Science Program Reshapes Scientific Research, Powered by NVIDIA AI Infrastructure。系统已读取原始来源（blogs.nvidia.com），可作为该事件的直接依据，证据强度为较强。这条信息可作为今日 AI 行业动态的有效线索，适合进入团队情报池。",
+      "why_important": "这条信息与 AI 行业动态相关，适合进入团队情报池继续观察。",
+      "content_layer": "insight",
+      "topic": "unknown",
+      "normalized_event_type": "unknown",
+      "entities": [],
+      "platforms": [
+        "nvidia"
+      ],
+      "member_count": 1,
+      "source_news_ids": [
+        46
+      ],
+      "source_items": [
+        {
+          "platform": "nvidia",
+          "title": "NAIRR Science Program Reshapes Scientific Research, Powered by NVIDIA AI Infrastructure",
+          "url": "https://blogs.nvidia.com/blog/nairr-scientific-research-ai-infrastructure/",
+          "pubtime": "2026-06-22T13:00:38+00:00",
+          "authors": [],
+          "scrape_date": "2026-06-26T15:30:09+08:00",
+          "source_news_id": 46,
+          "classification_decision": null,
+          "classification_reason": null
+        }
+      ],
+      "latest_pubtime": "2026-06-22T13:00:38+00:00",
+      "confidence": 1.0,
+      "importance_score": 53.0,
+      "source_score": 88.0,
+      "freshness_score": 34.0,
+      "relevance_score": 98.0,
+      "actionability_score": 58.0,
+      "novelty_score": 61.0,
+      "risk_penalty": 0.0,
+      "final_score": 65.2,
+      "score_reason": "impact=53, source=88, freshness=34, relevance=98, actionability=58, novelty=61, risk_penalty=0, focus=ai_compute_chip",
+      "verify_status": "verified",
+      "verify_reason": "包含官方来源。",
+      "text_quality": "ok",
+      "report_section": "insight",
+      "should_include_report": true,
+      "report_reason": "达到研究、评测或方法论内容入选阈值。",
+      "report_tags": [
+        "insight",
+        "single_platform",
+        "strong_source",
+        "unknown",
+        "verified"
+      ],
+      "section_scores": {
+        "top_news": 66.36,
+        "insight": 73.42,
+        "deep_asset": 71.82,
+        "watchlist": 56.44
+      },
+      "evidence_summary": {
+        "canonical_claim": "NAIRR Science Program更新AI 动态。",
+        "key_facts": [
+          "NAIRR Science Program Reshapes Scientific Research, Powered by NVIDIA AI Infrastructure | NVIDIA Skip to content NAIRR Science Program Reshapes Scientific Research, Powered by NVIDIA AI Infrastructure June 22, 2026 by Zoe Kessler 0 Comments Share Share This Article Facebook LinkedIn Copy link Link copied!",
+          "National Science Foundation ’s National Artificial Intelligence Research Resource (NAIRR) pilot program has driven innovative research across the U.S."
+        ],
+        "domains": [
+          "blogs.nvidia.com"
+        ],
+        "source_agreement": "single_source",
+        "evidence_strength": "strong",
+        "mismatch_flags": [],
+        "needs_review": false,
+        "fetched_source_count": 1,
+        "requested_source_count": 1,
+        "duplicate_key": {
+          "main_entity": "",
+          "event_type": "unknown",
+          "title_key": "infrastructure nairr nvidia powered program research reshapes science"
+        },
+        "authors": [
+          "Zoe Kessler"
+        ],
+        "institutions": [
+          "NVIDIA Blog"
+        ],
+        "published_at": "2026-06-22T13:00:38+00:00",
+        "brief": "原文回溯显示，NAIRR Science Program Reshapes Scientific Research, Powered by NVIDIA AI Infrastructure。系统已读取原始来源（blogs.nvidia.com），可作为该事件的直接依据，证据强度为较强。这条信息可作为今日 AI 行业动态的有效线索，适合进入团队情报池。"
+      },
+      "warnings": [],
+      "original_event": {
+        "event_id": "evt_20260626_0047",
+        "event_label": "NAIRR Science Program Reshapes Scientific Research, Powered by NVIDIA AI Infrastructure",
+        "member_count": 1,
+        "platforms": [
+          "nvidia"
+        ],
+        "latest_pubtime": "2026-06-22T13:00:38+00:00",
+        "representative_titles": [
+          "NAIRR Science Program Reshapes Scientific Research, Powered by NVIDIA AI Infrastructure"
+        ],
+        "confidence": 1.0
+      }
+    },
+    {
+      "event_id": "evt_20260626_0070",
+      "title": "Is it agentic enough? Benchmarking open models on your own tooling",
+      "one_sentence": "原文回溯显示，Is it agentic enough? Benchmarking open models on your own tooling。系统已读取原始来源（huggingface.co），可作为该事件的直接依据，证据强度为较强。这条信息可作为今日 AI 行业动态的有效线索，适合进入团队情报池。",
+      "why_important": "这条信息与 AI 行业动态相关，适合进入团队情报池继续观察。",
+      "content_layer": "insight",
+      "topic": "unknown",
+      "normalized_event_type": "unknown",
+      "entities": [],
+      "platforms": [
+        "huggingface"
+      ],
+      "member_count": 1,
+      "source_news_ids": [
+        69
+      ],
+      "source_items": [
+        {
+          "platform": "huggingface",
+          "title": "Is it agentic enough? Benchmarking open models on your own tooling",
+          "url": "https://huggingface.co/blog/is-it-agentic-enough",
+          "pubtime": "2026-06-18T00:00:00+00:00",
+          "authors": [],
+          "scrape_date": "2026-06-26T15:30:09+08:00",
+          "source_news_id": 69,
+          "classification_decision": null,
+          "classification_reason": null
+        }
+      ],
+      "latest_pubtime": "2026-06-18T00:00:00+00:00",
+      "confidence": 1.0,
+      "importance_score": 45.0,
+      "source_score": 88.0,
+      "freshness_score": 34.0,
+      "relevance_score": 88.0,
+      "actionability_score": 68.0,
+      "novelty_score": 58.0,
+      "risk_penalty": 0.0,
+      "final_score": 62.0,
+      "score_reason": "impact=45, source=88, freshness=34, relevance=88, actionability=68, novelty=58, risk_penalty=0",
+      "verify_status": "verified",
+      "verify_reason": "包含官方来源。",
+      "text_quality": "ok",
+      "report_section": "insight",
+      "should_include_report": true,
+      "report_reason": "达到研究、评测或方法论内容入选阈值。",
+      "report_tags": [
+        "insight",
+        "single_platform",
+        "strong_source",
+        "unknown",
+        "verified"
+      ],
+      "section_scores": {
+        "top_news": 58.24,
+        "insight": 65.64,
+        "deep_asset": 69.7,
+        "watchlist": 50.18
+      },
+      "evidence_summary": {
+        "canonical_claim": "Is更新AI 动态，重点涉及智能体、能力评测。",
+        "key_facts": [
+          "Benchmarking open models on your own tooling Hugging Face Models Datasets Spaces Buckets new Docs Enterprise Pricing Website Tasks HuggingChat Collections Languages Organizations Community Blog Posts Daily Papers Learn Discord Forum GitHub Solutions Team & Enterprise Hugging Face PRO Enterprise Support Inference Provid",
+          "Benchmarking open models on your own tooling Published June 18, 2026 Update on GitHub Upvote 19 +13 Lysandre lysandre Follow Nathan Habib SaylorTwift Follow Pedro Cuenca pcuenq Follow Testing software for agentic-use Not all successes are equal How do we run evaluations?"
+        ],
+        "domains": [
+          "huggingface.co"
+        ],
+        "source_agreement": "single_source",
+        "evidence_strength": "strong",
+        "mismatch_flags": [],
+        "needs_review": false,
+        "fetched_source_count": 1,
+        "requested_source_count": 1,
+        "duplicate_key": {
+          "main_entity": "",
+          "event_type": "unknown",
+          "title_key": "agentic benchmarking enough models open tooling your"
+        },
+        "authors": [
+          "Lysandre",
+          "Nathan Habib",
+          "Pedro Cuenca"
+        ],
+        "institutions": [
+          "Hugging Face"
+        ],
+        "published_at": "2026-06-18T00:00:00.709Z",
+        "brief": "原文回溯显示，Is it agentic enough? Benchmarking open models on your own tooling。系统已读取原始来源（huggingface.co），可作为该事件的直接依据，证据强度为较强。这条信息可作为今日 AI 行业动态的有效线索，适合进入团队情报池。"
+      },
+      "warnings": [],
+      "original_event": {
+        "event_id": "evt_20260626_0070",
+        "event_label": "Is it agentic enough? Benchmarking open models on your own tooling",
+        "member_count": 1,
+        "platforms": [
+          "huggingface"
+        ],
+        "latest_pubtime": "2026-06-18T00:00:00+00:00",
+        "representative_titles": [
+          "Is it agentic enough? Benchmarking open models on your own tooling"
+        ],
+        "confidence": 1.0
+      }
+    },
+    {
+      "event_id": "evt_20260626_0025",
+      "title": "Investing in multi-agent AI safety research",
+      "one_sentence": "原文回溯显示，Investing in multi-agent AI safety research。系统已读取原始来源（deepmind.google），可作为该事件的直接依据，证据强度为较强。这条信息可作为今日 AI 行业动态的有效线索，适合进入团队情报池。",
+      "why_important": "这条信息与 AI 行业动态相关，适合进入团队情报池继续观察。",
+      "content_layer": "insight",
+      "topic": "unknown",
+      "normalized_event_type": "unknown",
+      "entities": [],
+      "platforms": [
+        "google-deepmind"
+      ],
+      "member_count": 1,
+      "source_news_ids": [
+        24
+      ],
+      "source_items": [
+        {
+          "platform": "google-deepmind",
+          "title": "Investing in multi-agent AI safety research",
+          "url": "https://deepmind.google/blog/investing-in-multi-agent-ai-safety-research/",
+          "pubtime": "2026-06-10T10:21:19+00:00",
+          "authors": [],
+          "scrape_date": "2026-06-26T15:30:09+08:00",
+          "source_news_id": 24,
+          "classification_decision": null,
+          "classification_reason": null
+        }
+      ],
+      "latest_pubtime": "2026-06-10T10:21:19+00:00",
+      "confidence": 1.0,
+      "importance_score": 45.0,
+      "source_score": 88.0,
+      "freshness_score": 34.0,
+      "relevance_score": 88.0,
+      "actionability_score": 50.0,
+      "novelty_score": 58.0,
+      "risk_penalty": 0.0,
+      "final_score": 60.2,
+      "score_reason": "impact=45, source=88, freshness=34, relevance=88, actionability=50, novelty=58, risk_penalty=0",
+      "verify_status": "verified",
+      "verify_reason": "包含官方来源。",
+      "text_quality": "ok",
+      "report_section": "insight",
+      "should_include_report": true,
+      "report_reason": "达到研究、评测或方法论内容入选阈值。",
+      "report_tags": [
+        "insight",
+        "single_platform",
+        "strong_source",
+        "unknown",
+        "verified"
+      ],
+      "section_scores": {
+        "top_news": 58.24,
+        "insight": 65.64,
+        "deep_asset": 63.58,
+        "watchlist": 47.3
+      },
+      "evidence_summary": {
+        "canonical_claim": "Investing更新AI 动态，重点涉及智能体。",
+        "key_facts": [
+          "â Google DeepMind Skip to main content Explore our next generation AI systems Explore models Gemini Gemini Build intelligent agents Gemini Omni Create anything from anything Nano Banana Create and edit detailed images Gemini Audio Talk, create and control audio Specialized models Veo Generate cinematic video with aud",
+          "Google DeepMind and partners announce multi-agent safety research funding call."
+        ],
+        "domains": [
+          "deepmind.google"
+        ],
+        "source_agreement": "single_source",
+        "evidence_strength": "strong",
+        "mismatch_flags": [],
+        "needs_review": false,
+        "fetched_source_count": 1,
+        "requested_source_count": 1,
+        "duplicate_key": {
+          "main_entity": "",
+          "event_type": "unknown",
+          "title_key": "investing multi-agent research safety"
+        },
+        "authors": [],
+        "institutions": [],
+        "published_at": null,
+        "brief": "原文回溯显示，Investing in multi-agent AI safety research。系统已读取原始来源（deepmind.google），可作为该事件的直接依据，证据强度为较强。这条信息可作为今日 AI 行业动态的有效线索，适合进入团队情报池。"
+      },
+      "warnings": [],
+      "original_event": {
+        "event_id": "evt_20260626_0025",
+        "event_label": "Investing in multi-agent AI safety research",
+        "member_count": 1,
+        "platforms": [
+          "google-deepmind"
+        ],
+        "latest_pubtime": "2026-06-10T10:21:19+00:00",
+        "representative_titles": [
+          "Investing in multi-agent AI safety research"
+        ],
+        "confidence": 1.0
+      }
+    }
+  ],
+  "deep_asset": [
+    {
+      "event_id": "evt_20260626_0006",
+      "title": "Patch the Planet: a Daybreak initiative to support open source maintainers",
+      "one_sentence": "原文回溯显示，Patch the Planet: a Daybreak initiative to support open source maintainers。系统已读取原始来源（openai.com），可作为该事件的直接依据，证据强度为较强。这条信息可作为今日 AI 行业动态的有效线索，适合进入团队情报池。",
+      "why_important": "这条信息与 AI 行业动态相关，适合进入团队情报池继续观察。",
+      "content_layer": "deep_asset",
+      "topic": "unknown",
+      "normalized_event_type": "unknown",
+      "entities": [],
+      "platforms": [
+        "openai"
+      ],
+      "member_count": 1,
+      "source_news_ids": [
+        5
+      ],
+      "source_items": [
+        {
+          "platform": "openai",
+          "title": "Patch the Planet: a Daybreak initiative to support open source maintainers",
+          "url": "https://openai.com/index/patch-the-planet",
+          "pubtime": "2026-06-22T10:00:00+00:00",
+          "authors": [],
+          "scrape_date": "2026-06-26T15:30:09+08:00",
+          "source_news_id": 5,
+          "classification_decision": null,
+          "classification_reason": null
+        }
+      ],
+      "latest_pubtime": "2026-06-22T10:00:00+00:00",
+      "confidence": 1.0,
+      "importance_score": 45.0,
+      "source_score": 88.0,
+      "freshness_score": 34.0,
+      "relevance_score": 88.0,
+      "actionability_score": 68.0,
+      "novelty_score": 74.0,
+      "risk_penalty": 0.0,
+      "final_score": 63.6,
+      "score_reason": "impact=45, source=88, freshness=34, relevance=88, actionability=68, novelty=74, risk_penalty=0",
+      "verify_status": "verified",
+      "verify_reason": "包含官方来源。",
+      "text_quality": "ok",
+      "report_section": "deep_asset",
+      "should_include_report": true,
+      "report_reason": "具备长期沉淀价值，且有资源证据或较强可行动性。",
+      "report_tags": [
+        "asset_candidate",
+        "deep_asset",
+        "novel",
+        "single_platform",
+        "strong_source",
+        "unknown",
+        "verified"
+      ],
+      "section_scores": {
+        "top_news": 59.52,
+        "insight": 70.44,
+        "deep_asset": 73.54,
+        "watchlist": 53.06
+      },
+      "evidence_summary": {
+        "canonical_claim": "Patch更新AI 动态，重点涉及开源生态。",
+        "key_facts": [
+          "Patch the Planet: a Daybreak initiative to support open source maintainers | OpenAI Skip to main content Research Products Business Developers Company Foundation (opens in a new window) Log in Try ChatGPT (opens in a new window) Research Products Business Developers Company Foundation (opens in a new window) Try ChatGP",
+          "Early field notes and findings from developers Trail of Bits has dedicated security engineers to work full-time with Codex and GPT‑5.5‑Cyber across 19 open-source projects, and has already identified hundreds of security issues and merged dozens of patches, with many more still undergoing coordinated disclosure."
+        ],
+        "domains": [
+          "openai.com"
+        ],
+        "source_agreement": "single_source",
+        "evidence_strength": "strong",
+        "mismatch_flags": [],
+        "needs_review": false,
+        "fetched_source_count": 1,
+        "requested_source_count": 1,
+        "duplicate_key": {
+          "main_entity": "",
+          "event_type": "unknown",
+          "title_key": "daybreak initiative maintainers open patch planet source support"
+        },
+        "authors": [],
+        "institutions": [
+          "OpenAI"
+        ],
+        "published_at": null,
+        "brief": "原文回溯显示，Patch the Planet: a Daybreak initiative to support open source maintainers。系统已读取原始来源（openai.com），可作为该事件的直接依据，证据强度为较强。这条信息可作为今日 AI 行业动态的有效线索，适合进入团队情报池。"
+      },
+      "warnings": [],
+      "original_event": {
+        "event_id": "evt_20260626_0006",
+        "event_label": "Patch the Planet: a Daybreak initiative to support open source maintainers",
+        "member_count": 1,
+        "platforms": [
+          "openai"
+        ],
+        "latest_pubtime": "2026-06-22T10:00:00+00:00",
+        "representative_titles": [
+          "Patch the Planet: a Daybreak initiative to support open source maintainers"
+        ],
+        "confidence": 1.0
+      }
+    },
+    {
+      "event_id": "evt_20260626_0077",
+      "title": "The Open Source Community is backing OpenEnv for Agentic RL",
+      "one_sentence": "原文回溯显示，The Open Source Community is backing OpenEnv for Agentic RL。系统已读取原始来源（huggingface.co），可作为该事件的直接依据，证据强度为较强。这条信息可作为今日 AI 行业动态的有效线索，适合进入团队情报池。",
+      "why_important": "这条信息与 AI 行业动态相关，适合进入团队情报池继续观察。",
+      "content_layer": "deep_asset",
+      "topic": "unknown",
+      "normalized_event_type": "unknown",
+      "entities": [],
+      "platforms": [
+        "huggingface"
+      ],
+      "member_count": 1,
+      "source_news_ids": [
+        76
+      ],
+      "source_items": [
+        {
+          "platform": "huggingface",
+          "title": "The Open Source Community is backing OpenEnv for Agentic RL",
+          "url": "https://huggingface.co/blog/openenv-agentic-rl",
+          "pubtime": "2026-06-08T00:00:00+00:00",
+          "authors": [],
+          "scrape_date": "2026-06-26T15:30:09+08:00",
+          "source_news_id": 76,
+          "classification_decision": null,
+          "classification_reason": null
+        }
+      ],
+      "latest_pubtime": "2026-06-08T00:00:00+00:00",
+      "confidence": 1.0,
+      "importance_score": 45.0,
+      "source_score": 88.0,
+      "freshness_score": 34.0,
+      "relevance_score": 88.0,
+      "actionability_score": 68.0,
+      "novelty_score": 74.0,
+      "risk_penalty": 0.0,
+      "final_score": 63.6,
+      "score_reason": "impact=45, source=88, freshness=34, relevance=88, actionability=68, novelty=74, risk_penalty=0",
+      "verify_status": "verified",
+      "verify_reason": "包含官方来源。",
+      "text_quality": "ok",
+      "report_section": "deep_asset",
+      "should_include_report": true,
+      "report_reason": "具备长期沉淀价值，且有资源证据或较强可行动性。",
+      "report_tags": [
+        "asset_candidate",
+        "deep_asset",
+        "novel",
+        "single_platform",
+        "strong_source",
+        "unknown",
+        "verified"
+      ],
+      "section_scores": {
+        "top_news": 59.52,
+        "insight": 70.44,
+        "deep_asset": 73.54,
+        "watchlist": 53.06
+      },
+      "evidence_summary": {
+        "canonical_claim": "The Open Source更新AI 动态，重点涉及智能体、开源生态。",
+        "key_facts": [
+          "The Open Source Community is backing OpenEnv for Agentic RL Hugging Face Models Datasets Spaces Buckets new Docs Enterprise Pricing Website Tasks HuggingChat Collections Languages Organizations Community Blog Posts Daily Papers Learn Discord Forum GitHub Solutions Team & Enterprise Hugging Face PRO Enterprise Support I",
+          "More Articles from our Blog announcement open-source community OpenEnv in Practice: Evaluating Tool-Using Agents in Real-World Environments +1 35 February 12, 2026 announcement open-source community Building the Open"
+        ],
+        "domains": [
+          "huggingface.co"
+        ],
+        "source_agreement": "single_source",
+        "evidence_strength": "strong",
+        "mismatch_flags": [],
+        "needs_review": false,
+        "fetched_source_count": 1,
+        "requested_source_count": 1,
+        "duplicate_key": {
+          "main_entity": "",
+          "event_type": "unknown",
+          "title_key": "agentic backing community open openenv source"
+        },
+        "authors": [
+          "Joseph Spisak",
+          "Lysandre",
+          "Davide Testuggine",
+          "Joy Liu",
+          "Peyton Walters",
+          "Chris Wing",
+          "Andrew Zhou",
+          "Govind Kamtamneni"
+        ],
+        "institutions": [
+          "Hugging Face"
+        ],
+        "published_at": "2026-06-08T00:00:00.705Z",
+        "brief": "原文回溯显示，The Open Source Community is backing OpenEnv for Agentic RL。系统已读取原始来源（huggingface.co），可作为该事件的直接依据，证据强度为较强。这条信息可作为今日 AI 行业动态的有效线索，适合进入团队情报池。"
+      },
+      "warnings": [],
+      "original_event": {
+        "event_id": "evt_20260626_0077",
+        "event_label": "The Open Source Community is backing OpenEnv for Agentic RL",
+        "member_count": 1,
+        "platforms": [
+          "huggingface"
+        ],
+        "latest_pubtime": "2026-06-08T00:00:00+00:00",
+        "representative_titles": [
+          "The Open Source Community is backing OpenEnv for Agentic RL"
+        ],
+        "confidence": 1.0
+      }
+    }
+  ],
+  "watchlist": []
+}

@@ -1,0 +1,82 @@
+[
+  {
+    "section": "浅层",
+    "index": 1,
+    "title": "OpenAI and Broadcom unveil LLM-optimized inference chip",
+    "stable_key": "浅层|1|OpenAI and Broadcom unveil LLM-optimized inference chip",
+    "png_path": "data/output/news_images/png/shallow-01.png",
+    "image_key": "img_v3_0213c_beb281e0-63bf-4c40-939f-180aaf8c02bg"
+  },
+  {
+    "section": "浅层",
+    "index": 2,
+    "title": "From Materials Simulation to Experimental Astronomy, New NVIDIA AI Software Unlocks Scientific Discoveries",
+    "stable_key": "浅层|2|From Materials Simulation to Experimental Astronomy, New NVIDIA AI Software Unlocks Scientific Discoveries",
+    "png_path": "data/output/news_images/png/shallow-02.png",
+    "image_key": "img_v3_0213c_2f520108-4c4d-4f72-b754-eb1121aa1d6g"
+  },
+  {
+    "section": "浅层",
+    "index": 3,
+    "title": "A near-autonomous AI chemist improves a challenging reaction in medicinal chemistry",
+    "stable_key": "浅层|3|A near-autonomous AI chemist improves a challenging reaction in medicinal chemistry",
+    "png_path": "data/output/news_images/png/shallow-03.png",
+    "image_key": "img_v3_0213c_90cbbca1-0c9d-42c4-9aec-ccbeff91a0dg"
+  },
+  {
+    "section": "浅层",
+    "index": 4,
+    "title": "Samsung Electronics brings ChatGPT and Codex to employees",
+    "stable_key": "浅层|4|Samsung Electronics brings ChatGPT and Codex to employees",
+    "png_path": "data/output/news_images/png/shallow-04.png",
+    "image_key": "img_v3_0213c_6588c2b7-066c-49b9-b4e6-57887524814g"
+  },
+  {
+    "section": "浅层",
+    "index": 5,
+    "title": "Introducing computer use in Gemini 3.5 Flash",
+    "stable_key": "浅层|5|Introducing computer use in Gemini 3.5 Flash",
+    "png_path": "data/output/news_images/png/shallow-05.png",
+    "image_key": "img_v3_0213c_e204be3d-817d-40eb-b110-c11d0f81579g"
+  },
+  {
+    "section": "中层",
+    "index": 1,
+    "title": "NAIRR Science Program Reshapes Scientific Research, Powered by NVIDIA AI Infrastructure",
+    "stable_key": "中层|1|NAIRR Science Program Reshapes Scientific Research, Powered by NVIDIA AI Infrastructure",
+    "png_path": "data/output/news_images/png/middle-01.png",
+    "image_key": "img_v3_0213c_c6edc62c-3908-4719-8db1-a934ebea204g"
+  },
+  {
+    "section": "中层",
+    "index": 2,
+    "title": "Is it agentic enough? Benchmarking open models on your own tooling",
+    "stable_key": "中层|2|Is it agentic enough? Benchmarking open models on your own tooling",
+    "png_path": "data/output/news_images/png/middle-02.png",
+    "image_key": "img_v3_0213c_e5a3b9c0-11fc-4e61-80ea-848ed8533c7g"
+  },
+  {
+    "section": "中层",
+    "index": 3,
+    "title": "Investing in multi-agent AI safety research",
+    "stable_key": "中层|3|Investing in multi-agent AI safety research",
+    "png_path": "data/output/news_images/png/middle-03.png",
+    "image_key": "img_v3_0213c_f3dfcbcf-8d6c-4c7a-af7a-25668d32715g"
+  },
+  {
+    "section": "深层",
+    "index": 1,
+    "title": "Patch the Planet: a Daybreak initiative to support open source maintainers",
+    "stable_key": "深层|1|Patch the Planet: a Daybreak initiative to support open source maintainers",
+    "png_path": "data/output/news_images/png/deep-01.png",
+    "image_key": "img_v3_0213c_7321fe29-6a77-40fa-b205-74e77fed2e5g"
+  },
+  {
+    "section": "深层",
+    "index": 2,
+    "title": "The Open Source Community is backing OpenEnv for Agentic RL",
+    "stable_key": "深层|2|The Open Source Community is backing OpenEnv for Agentic RL",
+    "png_path": "data/output/news_images/png/deep-02.png",
+    "image_key": "img_v3_0213c_b98e8872-5364-41bc-be9e-7aa73592026g"
+  }
+]

@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      width: 1200px;
+      height: 630px;
+      font-family: "Hiragino Sans GB", "STHeiti", "PingFang SC", Arial, sans-serif;
+      color: #111827;
+      background: #f6f2ea;
+    }
+    .page {
+      width: 1200px;
+      height: 630px;
+      padding: 42px 54px;
+      background:
+        linear-gradient(90deg, rgba(17,24,39,.06) 1px, transparent 1px) 0 0 / 46px 46px,
+        linear-gradient(180deg, #fffaf0 0%, #eef6ff 100%);
+      position: relative;
+      overflow: hidden;
+    }
+    .masthead {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      border-bottom: 5px solid #111827;
+      padding-bottom: 20px;
+    }
+    .brand {
+      font-size: 76px;
+      line-height: .9;
+      font-weight: 900;
+      letter-spacing: 0;
+    }
+    .meta {
+      text-align: right;
+      font-size: 24px;
+      line-height: 1.45;
+      color: #374151;
+      font-weight: 700;
+    }
+    .lead {
+      display: grid;
+      grid-template-columns: 1.2fr .8fr;
+      gap: 36px;
+      padding-top: 34px;
+    }
+    .headline {
+      font-size: 48px;
+      line-height: 1.12;
+      font-weight: 900;
+      margin: 0 0 18px;
+    }
+    .summary {
+      font-size: 25px;
+      line-height: 1.45;
+      color: #1f2937;
+      margin: 0;
+    }
+    .side {
+      border-left: 3px solid #111827;
+      padding-left: 30px;
+    }
+    .kicker {
+      font-size: 20px;
+      font-weight: 900;
+      color: #2563eb;
+      margin-bottom: 12px;
+    }
+    .item {
+      border-top: 2px solid rgba(17,24,39,.35);
+      padding: 16px 0;
+      font-size: 24px;
+      line-height: 1.28;
+      font-weight: 800;
+    }
+    .footer {
+      position: absolute;
+      left: 54px;
+      right: 54px;
+      bottom: 34px;
+      border-top: 2px solid rgba(17,24,39,.55);
+      padding-top: 16px;
+      display: flex;
+      justify-content: space-between;
+      color: #374151;
+      font-size: 22px;
+      font-weight: 800;
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <section class="masthead">
+      <div class="brand">AI NEWS<br>DAILY</div>
+      <div class="meta">2026-07-06<br>要闻 5 / 研究 4 / 长读 2</div>
+    </section>
+    <section class="lead">
+      <article>
+        <h1 class="headline">OpenAI 与 Broadcom 推出面向 LLM 推理的定制芯片</h1>
+        <p class="summary">今日头条聚焦 AI 推理芯片、科学计算、智能体评测和开源生态。所有核心内容已整理在飞书卡片内，手机端无需跳转外站即可阅读。</p>
+      </article>
+      <aside class="side">
+        <div class="kicker">今日主线</div>
+        <div class="item">智能体与自动化工作流</div>
+        <div class="item">AI 科学与基础设施</div>
+        <div class="item">安全评测与开源资源</div>
+      </aside>
+    </section>
+    <section class="footer">
+      <span>NewsAgent 自动生成</span>
+      <span>适合团队晨会与情报跟踪</span>
+    </section>
+  </main>
+</body>
+</html>

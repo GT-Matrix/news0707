@@ -1,0 +1,582 @@
+[
+  {
+    "event_id": "evt_20260626_0002",
+    "title": "OpenAI and Broadcom unveil LLM-optimized inference chip",
+    "report_section": "top_news",
+    "evidence_items": [
+      {
+        "source_news_id": 1,
+        "platform": "openai",
+        "url": "https://openai.com/index/openai-broadcom-jalapeno-inference-chip",
+        "title": "OpenAI and Broadcom unveil LLM-optimized inference chip",
+        "fetched": true,
+        "http_status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "canonical_domain": "openai.com",
+        "text": "OpenAI and Broadcom unveil LLM-optimized inference chip | OpenAI Skip to main content Research Products Business Developers Company Foundation (opens in a new window) Log in Try ChatGPT (opens in a new window) Research Products Business Developers Company Foundation (opens in a new window) Try ChatGPT (opens in a new window) Login OpenAI June 24, 2026 Company OpenAI and Broadcom unveil LLM-optimized inference chip Loading… Share Designed to be the best inference platform for LLMs Designed to be the best inference platform for LLMs Nine-month tape-out, accelerated by OpenAI models Building a multi-generation platform with partners Making advanced AI more broadly available Table of contents Designed to be the best inference platform for LLMs Nine-month tape-out, accelerated by OpenAI models Building a multi-generation platform with partners Making advanced AI more broadly available Early testing shows that the first-generation accelerator will deliver performance per watt substantially better than current state-of-the-art Built from the ground up for current and future LLMs across the industry Developed from design to production in nine months, accelerated by OpenAI’s models Expands OpenAI’s full-stack platform, from products to models and now to chips To be deployed at gigawatt scale with data center partners, over multiple generations OpenAI and Broadcom (NASDAQ: AVGO) today unveiled Jalapeño, OpenAI’s first Intelligence Processor: an accelerator architected around OpenAI’s vision for the future of LLM inference, and the first AI accelerator in a multi-generation compute platform the companies are building together to make advanced AI faster, more reliable, and more accessible to more people. Jalapeño was delivered to OpenAI CEO Sam Altman and President Greg Brockman by Broadcom President and CEO Hock Tan and President Charlie Kawwas, marking an important step in OpenAI’s strategy to build the full stack behind its models and products. OpenAI designed the chip from scratch around its deep understanding of LLM fundamentals, informed by its roadmap of models, kernels, serving systems, and product needs, with partners Broadcom and Celestica, helping industrialize the platform through chip implementation, board, rack system integration, high-performance networking, and scalable production systems. Jalapeño is designed with flexibility to work with all LLMs guided by OpenAI’s insights into the inference needs of current and future AI models across the industry. Engineering samples of the Jalapeño chip are running ML workloads in the lab at production target frequency and power, including GPT‑5.3‑Codex‑Spark. While OpenAI is still measuring final performance, early testing shows that Jalapeño will deliver performance per watt substantially better than current state-of-the-art. A detailed technical report on performance will be presented in the coming months. The architecture reduces data movement and balances compute, memory, and networking resources to achieve realized utilization much closer to theoretical peak performance. Broadcom’s silicon implementation and networking technologies, including Tomahawk networking silicon, help bring the platform to large-scale production. “The world is moving to a compute-powered economy,” said Greg Brockman, President and Co-Founder of OpenAI. “Jalapeño is part of our long-term full-stack infrastructure strategy to make compute more abundant, resulting in AI which is faster, more reliable, more affordable for people and businesses, and can be used to solve more important problems. By designing more of the stack ourselves, we can serve more intelligence with greater efficiency and keep pushing advanced AI toward broader access.” “Jalapeño was designed from the ground up for LLM inference using detailed insights from our close collaboration with OpenAI researchers,” said Richard Ho, who leads OpenAI’s hardware program. “We optimized the architecture around the kernels, memory movement, networking, and serving patterns that matter most for frontier AI models. Based on early testing, Jalapeño will efficiently execute our most important workloads close to the hardware’s theoretical limits.” “Our collaboration with OpenAI represents a fundamental commitment to scaling the physical infrastructure required for the next decade of AI,” said Hock Tan, President and CEO, Broadcom. “This is just the beginning of a multi-generation roadmap. By co-developing our industry-leading silicon directly with OpenAI, we are enabling the deployment of gigawatt scale data centers with Microsoft and other partners beginning in 2026.” Designed to be the best inference platform for LLMs Jalapeño is a blank-slate design for modern LLM inference, not a general-purpose accelerator adapted from earlier AI workloads. It is informed by the systems OpenAI runs every day across ChatGPT, Codex, the API, and future agentic products, while also being designed for current and future LLMs across the industry. The goal is to combine the power and throughput of today’s leading AI accelerators with latency closer to the fastest specialized inference systems, making Jalapeño well suited for interactive LLM products at scale. That is the full-stack advantage. OpenAI is not only developing frontier models or building products on top of them; it is designing the infrastructure underneath them: chip architecture, kernels, memory systems, networking, scheduling, deployment systems, and product experience. Because OpenAI operates across the stack, each layer can be optimized around the same goal: making its models faster, more reliable, and more affordable for users. Jalapeño strengthens the flywheel behind OpenAI’s progress. Better infrastructure drives compute efficiency. Greater compute efficiency enables better training and serving, ultimately powering more capable AI models. Better models become better products for people, developers, and businesses. Better products drive more usage, more customers, a",
+        "text_chars": 9436,
+        "authors": [],
+        "institutions": [
+          "OpenAI"
+        ],
+        "published_at": null,
+        "fetch_error": null
+      },
+      {
+        "source_news_id": 188,
+        "platform": "ars-technica",
+        "url": "https://arstechnica.com/gadgets/2026/06/openai-and-broadcom-announce-chip-designed-for-llm-inference-at-scale/",
+        "title": "OpenAI and Broadcom announce chip designed for LLM inference at scale",
+        "fetched": true,
+        "http_status": 200,
+        "content_type": "text/html; charset=UTF-8",
+        "canonical_domain": "arstechnica.com",
+        "text": "OpenAI and Broadcom announce chip designed for LLM inference at scale - Ars Technica Skip to content Ars Technica home Sections Forum Subscribe Search AI Biz & IT Cars Culture Gaming Health Policy Science Security Space Tech Feature Reviews AI Biz & IT Cars Culture Gaming Health Policy Science Security Space Tech Forum Subscribe Story text Size Small Standard Large Width Standard Wide Links Standard Orange * Subscribers only Learn more Pin to story Theme HyperLight Day & Night Dark System Search Sign In Sign in dialog... Sign in Full-Stack AI OpenAI and Broadcom announce chip designed for LLM inference at scale The silicon race is heating up amid the struggle to keep up with demand. Samuel Axon Jun 24, 2026 6:28 pm 62 OpenAI CEO Sam Altman and Broadcom President and CEO Hock Tan. Credit: OpenAI OpenAI CEO Sam Altman and Broadcom President and CEO Hock Tan. Credit: OpenAI Text settings Story text Size Small Standard Large Width Standard Wide Links Standard Orange * Subscribers only Learn more Minimize to nav OpenAI, the company behind ChatGPT and Codex and the models those tools use, and Broadcom, an established silicon supplier, have announced a new chip, called Jalapeño, designed specifically for large language model inference in data centers. The companies intend to deploy the chip at large data centers and claim this is just the first generation in a long-term project that will see chips refined over time. Broadcom says that this ASIC (Application-Specific Integrated Circuit) was designed from scratch for LLM inference, based on “detailed insights” from the company’s conversations with researchers at OpenAI, and that the chip’s development was informed by OpenAI’s own roadmap for future models and products. The design and production of the chip took nine months. The promise is that this chip is more specialized for the current needs of LLMs than those that inference systems currently run on in existing data centers. OpenAI claims that “early testing shows that Jalapeño will deliver performance per watt substantially better than current state-of-the-art,” but notes that it is not done measuring performance, and that a “detailed technical report will be presented in the coming months.” Until then, we don’t have many details to go on. The company, which is known for its ChatGPT and Codex services and harnesses, hopes to ultimately own the full stack behind its models and products, reducing dependence on outside companies like Nvidia and ostensibly providing better performance or efficiency thanks to vertical integration. More generally, OpenAI and its competitors are interested in custom silicon because it’s another way to potentially squeeze out more capacity amid a global compute crunch, as competing companies scramble for limited data center capacity. While Broadcom was already a successful chipmaker for customers building out compute infrastructure, it has seen substantial movement recently as it has built new business around providing custom chips to hyperscalers and the teams building frontier models during the current AI boom. Both companies claim Jalapeño chips will be deployed in data centers by the end of this year. Samuel Axon Senior Editor Samuel Axon Senior Editor Samuel Axon is the editorial lead for tech and gaming coverage at Ars Technica. He covers AI, software development, gaming, entertainment, and mixed reality. He has been writing about gaming and technology for nearly two decades at Engadget, PC World, Mashable, Vice, Polygon, Wired, and others. He previously ran a marketing and PR agency in the gaming industry, led editorial for the TV network CBS, and worked on social media marketing strategy for Samsung Mobile at the creative agency SPCSHP. He also is an independent software and game developer for iOS, Windows, and other platforms, and he is a graduate of DePaul University, where he studied interactive media and software development. 62 Comments Comments Forum view Loading comments... Prev story Next story Most Read 1. FCC to end Biden-era rule that forces ISPs to list all their fees 2. Secret Claude tracker shocks users after Anthropic’s anti-surveillance stance 3. The Czinger 21C might be the wildest car we drive all year 4. Katalyst's satellite rescue mission is now in pursuit of NASA's Swift 5. The incredible shrinking Xbox: Five studios, 3,200 employees let go Customize Ars Technica has been separating the signal from the noise for over 25 years. With our unique combination of technical savvy and wide-ranging interest in the technological arts and sciences, Ars is the trusted source in a sea of information. After all, you don’t need to know everything, only what’s important. More from Ars About Us Staff Directory Ars Newsletters General FAQ Posting Guidelines AI Policy RSS Feeds Contact Contact us Advertise with us Reprints Manage Preferences © 2026 Condé Nast. All rights reserved. Use of and/or registration on any portion of this site constitutes acceptance of our User Agreement and Privacy Policy and Cookie Statement and Ars Technica Addendum and Your California Privacy Rights . Ars Technica may earn compensation on sales from links on this site. Read our affiliate link policy . The material on this site may not be reproduced, distributed, transmitted, cached or otherwise used, except with the prior written permission of Condé Nast. Ad Choices",
+        "text_chars": 5375,
+        "authors": [
+          "Samuel Axon"
+        ],
+        "institutions": [
+          "Ars Technica"
+        ],
+        "published_at": "2026-06-24T22:28:18+00:00",
+        "fetch_error": null
+      }
+    ],
+    "evidence_summary": {
+      "canonical_claim": "OpenAI更新AI 动态，重点涉及推理与算力。",
+      "key_facts": [
+        "OpenAI and Broadcom unveil LLM-optimized inference chip | OpenAI Skip to main content Research Products Business Developers Company Foundation (opens in a new window) Log in Try ChatGPT (opens in a new window) Research Products Business Developers Company Foundation (opens in a new window) Try ChatGPT (opens in a new w",
+        "OpenAI designed the chip from scratch around its deep understanding of LLM fundamentals, informed by its roadmap of models, kernels, serving systems, and product needs, with partners Broadcom and Celestica, helping industrialize the platform through chip implementation, board, rack system integration, high-performance ",
+        "OpenAI and Broadcom announce chip designed for LLM inference at scale - Ars Technica Skip to content Ars Technica home Sections Forum Subscribe Search AI Biz & IT Cars Culture Gaming Health Policy Science Security Space Tech Feature Reviews AI Biz & IT Cars Culture Gaming Health Policy Science Security Space Tech Forum",
+        "Credit: OpenAI Text settings Story text Size Small Standard Large Width Standard Wide Links Standard Orange * Subscribers only Learn more Minimize to nav OpenAI, the company behind ChatGPT and Codex and the models those tools use, and Broadcom, an established silicon supplier, have announced a new chip, called Jalapeño"
+      ],
+      "domains": [
+        "arstechnica.com",
+        "openai.com"
+      ],
+      "source_agreement": "multi_source",
+      "evidence_strength": "strong",
+      "mismatch_flags": [],
+      "needs_review": false,
+      "fetched_source_count": 2,
+      "requested_source_count": 2,
+      "duplicate_key": {
+        "main_entity": "",
+        "event_type": "unknown",
+        "title_key": "broadcom chip inference llm-optimized openai unveil"
+      },
+      "authors": [
+        "Samuel Axon"
+      ],
+      "institutions": [
+        "OpenAI",
+        "Ars Technica"
+      ],
+      "published_at": "2026-06-24T22:28:18+00:00",
+      "brief": "原文回溯显示，OpenAI and Broadcom unveil LLM-optimized inference chip。系统已读取 2 个原始来源（arstechnica.com、openai.com），相关页面指向同一事件，证据强度为较强。这条信息可作为今日 AI 行业动态的有效线索，适合进入团队情报池。"
+    }
+  },
+  {
+    "event_id": "evt_20260626_0048",
+    "title": "From Materials Simulation to Experimental Astronomy, New NVIDIA AI Software Unlocks Scientific Discoveries",
+    "report_section": "top_news",
+    "evidence_items": [
+      {
+        "source_news_id": 47,
+        "platform": "nvidia",
+        "url": "https://blogs.nvidia.com/blog/ai-for-science-software-cuda/",
+        "title": "From Materials Simulation to Experimental Astronomy, New NVIDIA AI Software Unlocks Scientific Discoveries",
+        "fetched": true,
+        "http_status": 200,
+        "content_type": "text/html; charset=UTF-8",
+        "canonical_domain": "blogs.nvidia.com",
+        "text": "From Materials Simulation to Experimental Astronomy, New NVIDIA AI Software Unlocks Scientific Discoveries | NVIDIA Blog Skip to content From Materials Simulation to Experimental Astronomy, New NVIDIA AI Software Unlocks Scientific Discoveries NVIDIA CUDA-X libraries, microservices and reference code accelerate AI for science. June 22, 2026 by Chris Porter 0 Comments Share Share This Article Facebook LinkedIn Copy link Link copied! At the ISC conference running in Hamburg this week, NVIDIA is introducing new software that speeds AI for science, from chemistry and materials discovery to the search for dark matter. The NVIDIA DAQIRI library and new NVIDIA ALCHEMI NIM microservices — as well as the NVIDIA cuPhoton reference code, coming soon — turn work that once took hours or days on CPUs into real-time, GPU-accelerated pipelines. They’re a part of NVIDIA CUDA-X , a collection of tools and libraries that deliver dramatically higher performance across application domains, including AI and high-performance computing. These performance gains are large and have real impact. Across disciplines, scientists are using AI and accelerated computing to generate data and insights with instruments and surveys faster than ever. For example, running on NVIDIA GB200 NVL72 systems, cuPhoton speeds loading, reading, processing and analysis of FITS data — the standard astronomical file format — from observatories and telescopes. In early access, cuPhoton accelerated loading and reading of FITS images collected by the Rubin Observatory’s Legacy Survey of Space and Time (LSST) by 14,900x. It also enabled up to 8,400x faster signal processing and analysis using 32 NVIDIA Grace Blackwell superchips. Ultimately, this means faster insights from the LSST camera — the largest digital camera ever built — which captures images of billions of far-away galaxies, as well as closer, faint objects that don’t reflect much light. New Software, From the Lab Bench to the Telescope The new software accelerates research on dark matter, materials simulation and more. NVIDIA cuPhoton is a reference code for scientists looking to extract insights from multidimensional data collected from telescopes, X-rays and laser experiments. It’s built to load, process, analyze and visualize petabytes of data, and can be used alongside other NVIDIA CUDA-X technologies to build an end-to-end accelerated pipeline for work in fields including astrophysics and astronomy. Researchers at Princeton University collaborated with NVIDIA to develop cuPhoton and will use it — along with Harvard University — for processing and analysis of massive data collected from observatories and dark energy surveys. NVIDIA DAQIRI — short for Data Acquisition for Integrated Real-time Instruments — is a high-performance networking library that streams data from fast detectors and sensors into NVIDIA software. Older systems are tied to fixed hardware and can drop data when instruments produce it faster than they can save it. DAQIRI keeps up by handling the stream as it arrives. A research project called A-GHOST was developed by scientists from CERN , the University of Chicago and University College London, in the framework of CERN openlab. It uses DAQIRI to run AI in real time on collision data recorded by the ATLAS Experiment at CERN. A-GHOST analyses data that would normally be rejected by ATLAS — over 99% of it, due to storage constraints — allowing it to catch potentially interesting signals that would otherwise be lost. NVIDIA ALCHEMI comprises a collection of domain-specific microservices and a toolkit for accelerating chemical and materials discovery, with applications across battery materials, catalysts, OLED displays, beauty products and more. NVIDIA released in March two ALCHEMI NIM microservices for batched geometry relaxation (BGR) and batched molecular dynamics (BMD). These AI-accelerated tools let researchers simulate millions of molecules and materials at once: BGR to find their most stable structures, BMD to simulate how they move over time. In addition, ALCHEMI is expected to soon include a microservice for the widely used Vienna Ab initio Simulation Package (VASP), enabling researchers to run materials simulations with higher GPU throughput. By running multiple VASP calculations on a single GPU with the NVIDIA Multi-Process Service , the microservice achieves a 3x speedup for geometry optimization — the process of finding the most stable arrangement of atoms in a material. Plus, developers and researchers can use the ALCHEMI Toolkit to accelerate training of AI surrogate models called machine learning interatomic potentials and easily build custom, high-performance atomistic simulation workflows. How Lila Sciences Runs the Scientific Method Nonstop With NVIDIA ALCHEMI Lila Sciences — which is building a scientific superintelligence platform and autonomous lab for life sciences, chemistry and materials science — collaborated with NVIDIA on a high-fidelity magnet simulation using ALCHEMI, demoed at NVIDIA GTC San Jose in March. Lila Sciences accelerated high-throughput materials screening by 50x using the ALCHEMI NIM microservice for BGR, identifying stable candidates that have higher chances of being synthesized. It then accelerated the calculation of magnetic properties by 30% for shortlisted candidates using the ALCHEMI VASP microservice in early access. Lila Sciences conducts materials simulation with NVIDIA ALCHEMI. The image above, courtesy of Lila Sciences, depicts film coupons cut out from a sample synthesized in a sputterer, a system for creating ultrathin, highly uniform coatings of metals or ceramics onto a surface. The speedups compound. ALCHEMI’s specialized kernels for TensorNet gave Lila a 6x speedup in training and inference and reduced memory usage by 3x, enabling simulations that previously took weeks in just days. Instead of running one experiment at a time, this approach evaluates multiple materials simultaneously in GPU memory and can ",
+        "text_chars": 8659,
+        "authors": [
+          "Chris Porter"
+        ],
+        "institutions": [
+          "NVIDIA Blog"
+        ],
+        "published_at": "2026-06-22T13:00:20+00:00",
+        "fetch_error": null
+      }
+    ],
+    "evidence_summary": {
+      "canonical_claim": "From Materials Simulation更新AI 动态。",
+      "key_facts": [
+        "From Materials Simulation to Experimental Astronomy, New NVIDIA AI Software Unlocks Scientific Discoveries | NVIDIA Blog Skip to content From Materials Simulation to Experimental Astronomy, New NVIDIA AI Software Unlocks Scientific Discoveries NVIDIA CUDA-X libraries, microservices and reference code accelerate AI for ",
+        "How Lila Sciences Runs the Scientific Method Nonstop With NVIDIA ALCHEMI Lila Sciences — which is building a scientific superintelligence platform and autonomous lab for life sciences, chemistry and materials science — collaborated with NVIDIA on a high-fidelity magnet simulation using ALCHEMI, demoed at NVIDIA GTC San"
+      ],
+      "domains": [
+        "blogs.nvidia.com"
+      ],
+      "source_agreement": "single_source",
+      "evidence_strength": "strong",
+      "mismatch_flags": [],
+      "needs_review": false,
+      "fetched_source_count": 1,
+      "requested_source_count": 1,
+      "duplicate_key": {
+        "main_entity": "",
+        "event_type": "unknown",
+        "title_key": "astronomy discoveries experimental from materials nvidia scientific simulation"
+      },
+      "authors": [
+        "Chris Porter"
+      ],
+      "institutions": [
+        "NVIDIA Blog"
+      ],
+      "published_at": "2026-06-22T13:00:20+00:00",
+      "brief": "原文回溯显示，From Materials Simulation to Experimental Astronomy, New NVIDIA AI Software Unlocks Scientific Discoveries。系统已读取原始来源（blogs.nvidia.com），可作为该事件的直接依据，证据强度为较强。这条信息可作为今日 AI 行业动态的有效线索，适合进入团队情报池。"
+    }
+  },
+  {
+    "event_id": "evt_20260626_0013",
+    "title": "A near-autonomous AI chemist improves a challenging reaction in medicinal chemistry",
+    "report_section": "top_news",
+    "evidence_items": [
+      {
+        "source_news_id": 12,
+        "platform": "openai",
+        "url": "https://openai.com/index/ai-chemist-improves-reaction",
+        "title": "A near-autonomous AI chemist improves a challenging reaction in medicinal chemistry",
+        "fetched": true,
+        "http_status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "canonical_domain": "openai.com",
+        "text": "A near-autonomous AI chemist improves a challenging reaction in medicinal chemistry | OpenAI Skip to main content Research Products Business Developers Company Foundation (opens in a new window) Log in Try ChatGPT (opens in a new window) Research Products Business Developers Company Foundation (opens in a new window) Try ChatGPT (opens in a new window) Login OpenAI June 17, 2026 Research Publication A near-autonomous AI chemist improves a challenging reaction in medicinal chemistry With Molecule.one’s Maria, GPT‑5.4 found a surprising additive boosting Chan-Lam Coupling yields for over 80% of tested substrates. Read the paper (opens in a new window) Read the abridged Chain-of-Thought (opens in a new window) Share Why the chemistry problem matters Why the chemistry problem matters Connecting GPT-5.4 to Maria AI and Lab What we found Limitations Preparedness What's next Table of contents Why the chemistry problem matters Connecting GPT-5.4 to Maria AI and Lab What we found Limitations Preparedness What's next OpenAI’s work in science is motivated by a simple belief: advanced AI can become a powerful partner for scientists, helping them explore more ideas, connect distant concepts, design better experiments, and accelerate discoveries that benefit humanity. We have already shared early examples of models contributing to novel results in mathematics, including work on the unit distance problem , in theoretical physics, through a new result on gluon amplitudes , and in biology, where GPT‑5 helped lower the cost of cell-free protein synthesis in an automated lab. We also introduced GPT‑Rosalind , a purpose-built model to support life sciences research and drug discovery workflows. This project extends that trajectory into medicinal chemistry, where progress cannot be measured by reasoning alone. A hypothesis has to work in the lab with real molecules, instruments, and experimental noise. Working with Molecule.one (opens in a new window) , we connected GPT‑5.4 to Maria—an agentic chemistry AI integrated with a high-throughput laboratory for autonomous research—and gave it an open-ended goal: to improve one of several important reaction classes. The system generated research proposals, designed and ran experiments, analyzed experimental data, and proposed follow-up experiments. Humans remained in the loop by designing steering and grading prompts and selecting proposals to test. They also made limited corrections to experimental plans, assisted with basic laboratory operations, and independently validated the final result. The most promising proposal, OAI-M1-03, focused on a difficult but useful version of Chan–Lam coupling, a reaction chemists use to form carbon-nitrogen bonds. Starting from the open-ended goal of improving Chan–Lam coupling for process chemistry, GPT‑5.4 independently identified primary sulfonamides as a challenging, high-value substrate class and suggested that mild oxidants, including TEMPO, could improve the reaction. Across two cycles of experimentation in Maria Lab that idea produced a significant improvement. Under the optimized conditions, measured yields improved for 88% of the boronic acids and 83% of the sulfonamides tested. The mean yield rose from 16.6% to 25.2%, and the share of reactions above 30% yield increased from 15.6% to 37.5%. Human chemists then repeated representative reactions at bench scale. Those experiments confirmed the microliter-scale results, showing higher yields for 11 of 14 substrate pairs, with a more than twofold increase in most cases. That matters because medicinal chemists need reactions that work not just in micro-liter screening experiments, but also in practical lab workflows used during drug discovery. Improvements in this area of medicinal chemistry are particularly exciting because synthesis is often a major bottleneck in drug discovery: scientists can only test the molecules they can make or otherwise obtain. The sulfonamide group appears in medicines across a wide range of therapeutic areas, including anticancer drugs, antimicrobials, and diuretics, yet the Chan–Lam coupling of primary sulfonamides with boronic acids has historically given low yields. Making this form of the reaction more reliable could give medicinal chemists a broader and more practical way to produce and explore potentially useful molecules. While this is still an early result, it provides another concrete example of the broader direction we are working toward: AI systems that can become valuable partners to scientists across much of the research loop. The model reviewed the literature, proposed an unexpected idea, helped design and analyze experiments, and arrived at a scientific finding that human chemists could evaluate. Maria Lab: Molecule.one's specialized high-throughput laboratory that ran 10,080 reactions in OAI-M1-03 Why the chemistry problem matters Organic chemistry underpins all small-molecule medicines, as well as products in agriculture, electronics, and materials science. A reaction is especially useful when it can make the same kind of chemical bond reliably across many different starting materials. When reactions produce low yields or too many unwanted byproducts, chemists may have to abandon otherwise promising molecules or spend significant time developing a different route. This makes synthesis a major bottleneck in drug discovery: scientists can generally only test the molecules they can make or otherwise obtain. Chan–Lam coupling is useful in medicinal chemistry because it forms carbon-nitrogen bonds, which are common in medicines. However, the reaction does not work equally well for every class of molecule. In particular, coupling primary sulfonamides with boronic acids has historically produced low yields. Sulfonamides are an important family of molecules found in medicines used in oncology and infectious disease. Making this reaction more reliable could give medicinal chemists a broader and more practical way to produce and explore pote",
+        "text_chars": 15560,
+        "authors": [],
+        "institutions": [
+          "OpenAI"
+        ],
+        "published_at": null,
+        "fetch_error": null
+      }
+    ],
+    "evidence_summary": {
+      "canonical_claim": "A更新AI 动态。",
+      "key_facts": [
+        "A near-autonomous AI chemist improves a challenging reaction in medicinal chemistry | OpenAI Skip to main content Research Products Business Developers Company Foundation (opens in a new window) Log in Try ChatGPT (opens in a new window) Research Products Business Developers Company Foundation (opens in a new window) T",
+        "Starting from the open-ended goal of improving Chan–Lam coupling for process chemistry, GPT‑5.4 independently identified primary sulfonamides as a challenging, high-value substrate class and suggested that mild oxidants, including TEMPO, could improve the reaction."
+      ],
+      "domains": [
+        "openai.com"
+      ],
+      "source_agreement": "single_source",
+      "evidence_strength": "strong",
+      "mismatch_flags": [],
+      "needs_review": false,
+      "fetched_source_count": 1,
+      "requested_source_count": 1,
+      "duplicate_key": {
+        "main_entity": "",
+        "event_type": "unknown",
+        "title_key": "challenging chemist chemistry improves medicinal near-autonomous reaction"
+      },
+      "authors": [],
+      "institutions": [
+        "OpenAI"
+      ],
+      "published_at": null,
+      "brief": "原文回溯显示，A near-autonomous AI chemist improves a challenging reaction in medicinal chemistry。系统已读取原始来源（openai.com），可作为该事件的直接依据，证据强度为较强。这条信息可作为今日 AI 行业动态的有效线索，适合进入团队情报池。"
+    }
+  },
+  {
+    "event_id": "evt_20260626_0009",
+    "title": "Samsung Electronics brings ChatGPT and Codex to employees",
+    "report_section": "top_news",
+    "evidence_items": [
+      {
+        "source_news_id": 8,
+        "platform": "openai",
+        "url": "https://openai.com/index/samsung-electronics-chatgpt-codex-deployment",
+        "title": "Samsung Electronics brings ChatGPT and Codex to employees",
+        "fetched": true,
+        "http_status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "canonical_domain": "openai.com",
+        "text": "Samsung Electronics brings ChatGPT and Codex to employees | OpenAI Skip to main content Research Products Business Developers Company Foundation (opens in a new window) Log in Try ChatGPT (opens in a new window) Research Products Business Developers Company Foundation (opens in a new window) Try ChatGPT (opens in a new window) Login OpenAI June 21, 2026 Company Samsung Electronics brings ChatGPT and Codex to employees The deployment is one of our largest to date. Loading… Share ChatGPT Enterprise and Codex available to all Samsung Electronics employees in Korea and all Device eXperience (DX) employees worldwide Samsung’s global deployment is one of OpenAI’s largest enterprise launches ever Samsung Electronics to use ChatGPT and Codex across its operations, from R&D and manufacturing to marketing, corporate functions, and other areas of its business Samsung Electronics is deploying ChatGPT Enterprise and Codex to its employees around the world as it accelerates AI adoption across the company. Under the agreement, ChatGPT and Codex will be made available to all Samsung Electronics employees in Korea, and all employees worldwide in its Device eXperience (DX) division. This represents one of OpenAI’s largest enterprise deployments to date. Samsung Electronics plans to use ChatGPT and Codex for technical and non-technical work, across a broad range of functions, including software development, marketing, product development, and manufacturing, to enhance employee productivity and problem-solving capabilities. Codex started as a tool for software development, but it’s increasingly useful for more kinds of work. With ChatGPT, Samsung Electronics employees perform a wide range of knowledge-based tasks more efficiently, including searching for and analyzing information, drafting documents, developing ideas, and interpreting data. ChatGPT Enterprise provides enterprise-grade capabilities that enable organizations to use AI securely and effectively, including data protection, user and access management, and security controls. These capabilities allow Samsung Electronics employees to use advanced AI within the company’s security policies and governance framework. Codex can enhance not only developer productivity through tasks such as writing, reviewing, and debugging code, but also the productivity of non-technical teams in their day-to-day work. For example, employees can use Codex to turn ideas into working software, internal tools, websites, and automated workflows. More than 5 million people now use Codex every week for technical and non-technical workflows and roles. Codex weekly active users in Korea have grown nearly 800% since February 1, 2026. “This historic deployment for OpenAI is particularly significant because Samsung Electronics, a global leader in technology and manufacturing, is embracing AI not as a tool limited to certain teams or functions, but as a core platform for improving how employees around the world work and innovate,” said Harrison Kim, General Manager of OpenAI Korea. “OpenAI will work closely with Samsung Electronics to help its employees level up with ChatGPT and Codex to move from ideas to execution faster, solve complex problems, and create new products and services.” OpenAI and Samsung Electronics previously began collaborating in the field of global AI infrastructure. Samsung Electronics is working with OpenAI to supply advanced memory semiconductors required for next-generation AI infrastructure. With Samsung Electronics’ adoption of ChatGPT Enterprise, the relationship between the two companies is expanding beyond AI infrastructure to encompass workforce transformation and company-wide AI adoption. Also in Korea, Seoul National University recently began providing ChatGPT Edu to all 47,000 members of its community, including students, faculty, and staff, as part of its transition toward becoming an AI-native campus. OpenAI has also worked with Kakao to enable people to ask ChatGPT questions and receive responses directly within KakaoTalk group chats, bringing ChatGPT into Korea’s widely used everyday messaging platform. Companies across a wide range of industries in Korea, including LG Electronics, LG Uplus, LG CNS, GS E&C, Samsung SDS, TVING, Krafton, Toss, MUSINSA, Korea Zinc, Nexen Tire, and HanaTour are also using ChatGPT Enterprise, OpenAI APIs, and Codex. 2026 Author OpenAI Keep reading View all How HP is scaling early AI wins across the enterprise Company Jun 28, 2026 How agents are transforming work Company Jun 25, 2026 OpenAI and Broadcom unveil LLM-optimized inference chip Company Jun 24, 2026 Research Research Index Research Overview Economic Research Latest Advancements GPT-5.5 GPT-5.4 GPT-5.3 Instant Safety Safety Approach Deployment Safety (opens in a new window) Security & Privacy Trust & Transparency Products ChatGPT (opens in a new window) ChatGPT Business (opens in a new window) ChatGPT Enterprise (opens in a new window) ChatGPT for Education (opens in a new window) Codex Release Notes API Platform Overview API Log In (opens in a new window) Docs (opens in a new window) Business Overview Solutions Resources Customer Stories Partner Network Contact Sales Developers Apps SDK (opens in a new window) Open Models Docs (opens in a new window) Resources (opens in a new window) Developer Forum (opens in a new window) Company About Us Our Charter Careers News Support Help Center (opens in a new window) More Stories Academy Livestreams Podcast RSS Terms & Policies Terms of Use Privacy Policy Other Policies (opens in a new window) (opens in a new window) (opens in a new window) (opens in a new window) (opens in a new window) (opens in a new window) (opens in a new window) OpenAI © 2015–2026 Manage Cookies English United States",
+        "text_chars": 5766,
+        "authors": [],
+        "institutions": [
+          "OpenAI"
+        ],
+        "published_at": null,
+        "fetch_error": null
+      }
+    ],
+    "evidence_summary": {
+      "canonical_claim": "Samsung Electronics更新AI 动态，重点涉及AI 编程。",
+      "key_facts": [
+        "Samsung Electronics brings ChatGPT and Codex to employees | OpenAI Skip to main content Research Products Business Developers Company Foundation (opens in a new window) Log in Try ChatGPT (opens in a new window) Research Products Business Developers Company Foundation (opens in a new window) Try ChatGPT (opens in a new",
+        "Loading… Share ChatGPT Enterprise and Codex available to all Samsung Electronics employees in Korea and all Device eXperience (DX) employees worldwide Samsung’s global deployment is one of OpenAI’s largest enterprise launches ever Samsung Electronics to use ChatGPT and Codex across its operations, from R&D and manufact"
+      ],
+      "domains": [
+        "openai.com"
+      ],
+      "source_agreement": "single_source",
+      "evidence_strength": "strong",
+      "mismatch_flags": [],
+      "needs_review": false,
+      "fetched_source_count": 1,
+      "requested_source_count": 1,
+      "duplicate_key": {
+        "main_entity": "",
+        "event_type": "unknown",
+        "title_key": "brings chatgpt codex electronics employees samsung"
+      },
+      "authors": [],
+      "institutions": [
+        "OpenAI"
+      ],
+      "published_at": null,
+      "brief": "原文回溯显示，Samsung Electronics brings ChatGPT and Codex to employees。系统已读取原始来源（openai.com），可作为该事件的直接依据，证据强度为较强。这条信息可作为今日 AI 行业动态的有效线索，适合进入团队情报池。"
+    }
+  },
+  {
+    "event_id": "evt_20260626_0021",
+    "title": "Introducing computer use in Gemini 3.5 Flash",
+    "report_section": "top_news",
+    "evidence_items": [
+      {
+        "source_news_id": 20,
+        "platform": "google-deepmind",
+        "url": "https://deepmind.google/blog/introducing-computer-use-in-gemini-3-5-flash/",
+        "title": "Introducing computer use in Gemini 3.5 Flash",
+        "fetched": true,
+        "http_status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "canonical_domain": "deepmind.google",
+        "text": "Introducing computer use in Gemini 3.5 Flash Skip to main content The Keyword Introducing computer use in Gemini 3.5 Flash Share x.com Facebook LinkedIn Mail Copy link Home Innovation & AI Innovation & AI Models & Research Google DeepMind Google Research Google Labs Gemini models Quantum computing See all Products Developer tools Gemini app NotebookLM See all Infrastructure & cloud Global network Google Cloud See all Technology Safety & Security Health See all Learn more: Google DeepMind blog Google Research blog Google Developers blog Google Cloud blog See all AI updates Models & Research Google DeepMind Google Research Google Labs Gemini models Quantum computing See all Products Developer tools Gemini app NotebookLM See all Infrastructure & cloud Global network Google Cloud See all Technology Safety & Security Health See all Learn more: Google DeepMind blog Google Research blog Google Developers blog Google Cloud blog See all AI updates Products & platforms Products & platforms Products Search Maps Chrome Google Health Google Workspace Learning & Education Shopping See all Platforms Android Google Play Wear OS See all Devices Pixel Google Nest Fitbit Chromebooks See all Learn more: Google Ads & Commerce blog Waze blog See all product updates Products Search Maps Chrome Google Health Google Workspace Learning & Education Shopping See all Platforms Android Google Play Wear OS See all Devices Pixel Google Nest Fitbit Chromebooks See all Learn more: Google Ads & Commerce blog Waze blog See all product updates Company news Company news Outreach & initiatives Creating opportunity Safety & security Google.org Public policy Sustainability Health See all Leadership Sundar Pichai, CEO More authors See all Inside Google Around the globe Life at Google See all Learn more: Google Security blog Outreach & initiatives Creating opportunity Safety & security Google.org Public policy Sustainability Health See all Leadership Sundar Pichai, CEO More authors See all Inside Google Around the globe Life at Google See all Learn more: Google Security blog Feed Subscribe Global (English) Africa (English) Australia (English) Brasil (Português) Canada (English) Canada (Français) Česko (Čeština) Deutschland (Deutsch) España (Español) France (Français) Greece (Ελληνικά) India (English) Indonesia (Bahasa Indonesia) Ireland (English) Italia (Italiano) 日本 (日本語) 대한민국 (한국어) Latinoamérica (Español) الشرق الأوسط وشمال أفريقيا (اللغة العربية) MENA (English) Nederlands (Nederland) New Zealand (English) Polska (Polski) Portugal (Português) România (Română) Sverige (Svenska) ประเทศไทย (ไทย) Türkiye (Türkçe) 台灣 (中文) [\"What's new in Android 17?\", \"What is the Google Home Speaker?\", \"How can I learn new AI skills?\"] Subscribe The Keyword Home Innovation & AI Innovation & AI Models & Research Google DeepMind Google Research Google Labs Gemini models Quantum computing See all Products Developer tools Gemini app NotebookLM See all Infrastructure & cloud Global network Google Cloud See all Technology Safety & Security Health See all Learn more: Google DeepMind blog Google Research blog Google Developers blog Google Cloud blog See all AI updates Products & platforms Products & platforms Products Search Maps Chrome Google Health Google Workspace Learning & Education Shopping See all Platforms Android Google Play Wear OS See all Devices Pixel Google Nest Fitbit Chromebooks See all Learn more: Google Ads & Commerce blog Waze blog See all product updates Company news Company news Outreach & initiatives Creating opportunity Safety & security Google.org Public policy Sustainability Health See all Leadership Sundar Pichai, CEO More authors See all Inside Google Around the globe Life at Google See all Learn more: Google Security blog Feed Images RSS feed Subscribe Breadcrumb Innovation & AI Models & research Gemini Models Introducing computer use in Gemini 3.5 Flash Jun 24, 2026 Share x.com Facebook LinkedIn Mail Copy link Computer use is now a built-in tool in Gemini 3.5 Flash to build agents that can interact across platforms. Mateo Quiros Product Manager, Google DeepMind Share x.com Facebook LinkedIn Mail Copy link Your browser does not support the audio element. Listen to article This content is generated by Google AI. Generative AI is experimental [[duration]] minutes Voice Speed Voice Speed 0.75X 1X 1.5X 2X Computer use is now a built-in tool supported in Gemini 3.5 Flash, delivering our best performance yet for agentic computer use tasks. Previously only available as a standalone Gemini 2.5 computer use model, computer use is now integrated natively in the main Gemini Flash model. Gemini already excels at function calling and using built-in tools like Search and Maps grounding. With built-in computer use capability, developers can now use 3.5 Flash to reliably build custom agents that can see, reason and take action across browser, mobile and desktop environments. This unlocks improved performance for long-horizon and enterprise automation tasks like continuous software testing and knowledge work across professional applications. Developers and enterprises can start using computer use in 3.5 Flash via the Gemini API and Gemini Enterprise Agent Platform 3.5 Flash uses computer use to analyse the Gemini app and return a categorized list of features. 3.5 Flash with computer use audits its own documentation for accessibility issues. Making computer use safe in 3.5 Flash To mitigate some of the prompt injection risks for agents operating in live environments, we use targeted adversarial training for computer use in Gemini 3.5 Flash. We’re also releasing two optional enterprise safeguard systems that enable enterprises to: Require explicit user confirmation for sensitive or irreversible actions. Automatically stop tasks if an indirect prompt injection is identified. Taking a “defense-in-depth” approach, we encourage developers to combine these features with secure sandboxing, human-in-the-loop verification and strict access controls. Additi",
+        "text_chars": 8208,
+        "authors": [
+          "Mateo Quiros"
+        ],
+        "institutions": [
+          "Google"
+        ],
+        "published_at": "2026-06-24",
+        "fetch_error": null
+      }
+    ],
+    "evidence_summary": {
+      "canonical_claim": "Introducing推出AI 动态。",
+      "key_facts": [
+        "Introducing computer use in Gemini 3.5 Flash Skip to main content The Keyword Introducing computer use in Gemini 3.5 Flash Share x.com Facebook LinkedIn Mail Copy link Home Innovation & AI Innovation & AI Models & Research Google DeepMind Google Research Google Labs Gemini models Quantum computing See all Products Deve",
+        "Generative AI is experimental [[duration]] minutes Voice Speed Voice Speed 0.75X 1X 1.5X 2X Computer use is now a built-in tool supported in Gemini 3.5 Flash, delivering our best performance yet for agentic computer use tasks."
+      ],
+      "domains": [
+        "deepmind.google"
+      ],
+      "source_agreement": "single_source",
+      "evidence_strength": "strong",
+      "mismatch_flags": [],
+      "needs_review": false,
+      "fetched_source_count": 1,
+      "requested_source_count": 1,
+      "duplicate_key": {
+        "main_entity": "",
+        "event_type": "unknown",
+        "title_key": "computer flash gemini introducing"
+      },
+      "authors": [
+        "Mateo Quiros"
+      ],
+      "institutions": [
+        "Google"
+      ],
+      "published_at": "2026-06-24",
+      "brief": "原文回溯显示，Introducing computer use in Gemini 3.5 Flash。系统已读取原始来源（deepmind.google），可作为该事件的直接依据，证据强度为较强。这条信息可作为今日 AI 行业动态的有效线索，适合进入团队情报池。"
+    }
+  },
+  {
+    "event_id": "evt_20260626_0047",
+    "title": "NAIRR Science Program Reshapes Scientific Research, Powered by NVIDIA AI Infrastructure",
+    "report_section": "insight",
+    "evidence_items": [
+      {
+        "source_news_id": 46,
+        "platform": "nvidia",
+        "url": "https://blogs.nvidia.com/blog/nairr-scientific-research-ai-infrastructure/",
+        "title": "NAIRR Science Program Reshapes Scientific Research, Powered by NVIDIA AI Infrastructure",
+        "fetched": true,
+        "http_status": 200,
+        "content_type": "text/html; charset=UTF-8",
+        "canonical_domain": "blogs.nvidia.com",
+        "text": "NAIRR Science Program Reshapes Scientific Research, Powered by NVIDIA AI Infrastructure | NVIDIA Skip to content NAIRR Science Program Reshapes Scientific Research, Powered by NVIDIA AI Infrastructure June 22, 2026 by Zoe Kessler 0 Comments Share Share This Article Facebook LinkedIn Copy link Link copied! For the past two years, t he U.S. National Science Foundation ’s National Artificial Intelligence Research Resource (NAIRR) pilot program has driven innovative research across the U.S. for over 700 projects — spanning protein prediction and infectious disease outbreak management. NVIDIA contributed to the NAIRR pilot through a cloud-based resource that gives researchers dedicated access to a minimum of four NVIDIA DGX nodes for at least a month. NVIDIA also provided technical support to onboard and assist the researchers throughout their projects. With NVIDIA’s AI infrastructure support and DGX reference architecture providing dedicated resources, researchers have collapsed workflow timelines and uncovered groundbreaking technologies that will reshape and advance industries such as healthcare, agriculture and energy. The potential for scientific exploration and discovery across the nation through NAIRR is boundless. Learn more about a few NAIRR projects below. Physical Simulations With Polymathic AI’s Well Dataset Simulation-to-real pipelines are becoming increasingly common across industries as a safer, more cost-efficient deployment method. Polymathic AI — a coalition of international scientists from Flatiron Institute, Cambridge University and Lawrence Berkeley National Lab — with the help of NVIDIA GPUs and NVIDIA NVLink interconnect technology is strengthening physical, fluidlike simulations with its large-scale dataset called the “Well.” The dataset will be used to train the largest and most broadly applicable foundation model for fluidlike behavior to date. This foundation model, named Walrus , has been made publicly available along with its data, code and pertained weights. Polymathic AI’s approach builds on previous work in physics pretraining environments — addressing current limitations in scale and pretraining diversity. The research group also plans to explore scaling laws to help accelerate the development of more powerful foundation models for scientific applications. University of Michigan ’s Fusion Model for Energy Storage Energy, a foundation of society, requires designing novel and efficient materials for energy storage and conversion. Researchers at the University of Michigan, led by Professor Venkat Viswanathan in the Department of Aerospace engineering, are developing a model-fusion framework that brings together domain-specific molecular AI and general-purpose large language models. The goal is to help computational scientists more easily explore chemical space, ask chemistry-specific questions in natural language and identify promising materials for next-generation energy technologies. The family of molecular foundation models, MIST (the Molecular Insight SMILES Transformers), is designed for discovery and exploration across chemical space. MIST models were pretrained on large unlabeled molecular datasets and use a novel tokenizer, Smirk, to better capture nuclear, electronic, geometric, isotopic and stereochemical information from molecular representations. MIST models have been fine-tuned on more than 400 structure-property relationships and can match or exceed state-of-the-art performance across benchmarks spanning electrochemistry, quantum chemistry, physiology and other domains. MIST was developed on a 40-GPU NVIDIA DGX cluster the researchers gained as part of a NAIRR allocation and an additional 200,000 NVIDIA GPU hours on ALCF’s Polaris cluster. The team used NVIDIA’s NGC PyTorch container to support reproducible GPU-accelerated development across the different clusters. Fusing MIST with general-purpose LLMs makes accurate quantum-chemical calculations more broadly accessible and accelerates the design of energy storage and conversion systems needed to enable widespread electrification of transportation, such as in the heavy-duty and aviation sectors. Boston University ’s BEACON AI Pipeline for Infectious Disease Detection Infectious diseases can spread rapidly in communities, causing surges in outbreaks. Boston University ’s Hariri Institute for Computing and the Center on Emerging Infectious Diseases is working to train and evaluate a LLM using NVIDIA accelerated compute, through an AI pipeline to support an outbreak monitoring program called BEACON — Biothreats Emergence, Analysis and Communications Network. This LLM is being trained using a large corpus of documents on infectious diseases and epidemic-prone priority pathogens to support the work of field experts and outbreak analysts working on BEACON. The model will be capable of analyzing online posts of emerging disease outbreaks on a global scale to extract features for downstream categorization and prioritization. BEACON will process signals from a variety of sources — including global disease-tracking platform HealthMap, news and social media feeds, subject-matter experts and individual communications via community boards or social media — to generate concise outbreak reports. These comprehensive outbreak analyses can inform clinical practice guidelines for emerging infectious diseases and identify gaps where further data is needed. Internationally deployed doctors, government organizations and academic researchers are already using the BEACON model to quickly identify and treat infectious diseases. “When you talk to infectious disease experts about what they used to do before we developed this pipeline, it used to take several hours for them to compose a report,” said Ioannis Paschalidis, director of Boston University’s Hariri Institute. “Now, producing a report gets done in roughly two minutes.” NAIRR and NVIDIA Across the Nation The latest scientific research doesn’t end there. Many other uni",
+        "text_chars": 7436,
+        "authors": [
+          "Zoe Kessler"
+        ],
+        "institutions": [
+          "NVIDIA Blog"
+        ],
+        "published_at": "2026-06-22T13:00:38+00:00",
+        "fetch_error": null
+      }
+    ],
+    "evidence_summary": {
+      "canonical_claim": "NAIRR Science Program更新AI 动态。",
+      "key_facts": [
+        "NAIRR Science Program Reshapes Scientific Research, Powered by NVIDIA AI Infrastructure | NVIDIA Skip to content NAIRR Science Program Reshapes Scientific Research, Powered by NVIDIA AI Infrastructure June 22, 2026 by Zoe Kessler 0 Comments Share Share This Article Facebook LinkedIn Copy link Link copied!",
+        "National Science Foundation ’s National Artificial Intelligence Research Resource (NAIRR) pilot program has driven innovative research across the U.S."
+      ],
+      "domains": [
+        "blogs.nvidia.com"
+      ],
+      "source_agreement": "single_source",
+      "evidence_strength": "strong",
+      "mismatch_flags": [],
+      "needs_review": false,
+      "fetched_source_count": 1,
+      "requested_source_count": 1,
+      "duplicate_key": {
+        "main_entity": "",
+        "event_type": "unknown",
+        "title_key": "infrastructure nairr nvidia powered program research reshapes science"
+      },
+      "authors": [
+        "Zoe Kessler"
+      ],
+      "institutions": [
+        "NVIDIA Blog"
+      ],
+      "published_at": "2026-06-22T13:00:38+00:00",
+      "brief": "原文回溯显示，NAIRR Science Program Reshapes Scientific Research, Powered by NVIDIA AI Infrastructure。系统已读取原始来源（blogs.nvidia.com），可作为该事件的直接依据，证据强度为较强。这条信息可作为今日 AI 行业动态的有效线索，适合进入团队情报池。"
+    }
+  },
+  {
+    "event_id": "evt_20260626_0006",
+    "title": "Patch the Planet: a Daybreak initiative to support open source maintainers",
+    "report_section": "deep_asset",
+    "evidence_items": [
+      {
+        "source_news_id": 5,
+        "platform": "openai",
+        "url": "https://openai.com/index/patch-the-planet",
+        "title": "Patch the Planet: a Daybreak initiative to support open source maintainers",
+        "fetched": true,
+        "http_status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "canonical_domain": "openai.com",
+        "text": "Patch the Planet: a Daybreak initiative to support open source maintainers | OpenAI Skip to main content Research Products Business Developers Company Foundation (opens in a new window) Log in Try ChatGPT (opens in a new window) Research Products Business Developers Company Foundation (opens in a new window) Try ChatGPT (opens in a new window) Login OpenAI June 22, 2026 Security Patch the Planet: a Daybreak initiative to support open source maintainers Loading… Share How Patch the Planet works How Patch the Planet works Early field notes and findings from developers What OpenAI Daybreak is already finding Operating systems Network Browsers Shared infrastructure, shared defense Table of contents How Patch the Planet works Early field notes and findings from developers What OpenAI Daybreak is already finding Operating systems Network Browsers Shared infrastructure, shared defense We are introducing Patch the Planet, a Daybreak initiative built with Trail of Bits to help maintainers strengthen the critical open-source software the world relies on. We’re pairing AI-assisted security research using our most cyber-capable models with expert human review to not only identify vulnerabilities, but help patch them. AI is accelerating vulnerability discovery, but discovery alone does not protect users. Many maintainers are already being asked to sort through more reports, more quickly, with the same limited time and resources. Patch the Planet is built to reduce that burden, not add to it: security engineers review findings before they reach maintainers, work with projects to develop patches and tests, and build reusable workflows that help teams continue improving security after the first fixes land. Trail of Bits has committed their entire security research organization (opens in a new window) towards this effort for our initial surge. They are working directly with maintainers to investigate and validate vulnerabilities, develop and test patches, and coordinate disclosure of vulnerabilities. Additionally, we will be partnering with HackerOne and Calif who are helping us take our efforts further with vulnerability triage, coordinated disclosure, and additional focused vulnerability discovery efforts. How Patch the Planet works Each engagement under Patch the Planet begins in consultation with the maintainer. For each collaboration, security engineers work with maintainers to understand each project’s needs, preferences, and where additional security effort would be most useful: vulnerability validation, patch development, CI/CD improvements, or longer-term security engineering. Once aligned, researchers investigate potential vulnerabilities, validate meaningful issues, develop or refine patches, support testing, and coordinate disclosure through the project's established channels. Initial participants include cURL, NATS Server, pyca/cryptography, Sigstore, aiohttp, the Go project, freenginx, Python, and python.org. These projects support widely used networking, cryptography, software supply chain, and language infrastructure, where stronger security can benefit a broad range of downstream products and services. Additional projects will join in future rounds. Security researchers are equipped with our frontier models as well as Codex Security (opens in a new window) to support the analysis, patch development, testing, and documentation. Participating projects receive access to ChatGPT Pro; conditional access to Codex Security; and API credits for core open-source development, maintainer automation, and release workflows. Trail of Bits has developed AI-assisted workflows for deduplication, triage, and patching that projects can run with this support. Early field notes and findings from developers Trail of Bits has dedicated security engineers to work full-time with Codex and GPT‑5.5‑Cyber across 19 open-source projects, and has already identified hundreds of security issues and merged dozens of patches, with many more still undergoing coordinated disclosure. The initial sprint also produced reusable security infrastructure: fuzzing harnesses, historical-CVE analysis pipelines, differential-testing systems, threat models, expanded test suites, and workflows for deduplication, false-positive filtering, severity correction, and patch generation. Some project-specific details will be shared later as testing, remediation, and coordinated disclosure progress. A few early examples show what the team was able to build and find: A fuzzing lab in less than a day. Trail of Bits engineers used repeated Codex /goal runs with GPT‑5.5‑Cyber to build an entire fuzzing lab covering dozens of entry points, variant builds, platforms, and novel test seeds. Engineers set the objectives and refined the prompts; the system then used coverage feedback to keep expanding into new surfaces, target edge cases, and filter weak or invalid candidates. Trail of Bits engineers found that, with limited guidance, GPT‑5.5‑Cyber made useful choices about where to expand coverage, which builds and entry points to probe, and which candidates were too weak to pursue. The completed setup took less than a day. Trail of Bits estimates that building the same lab manually would ordinarily take at least several weeks. A reusable pipeline for finding variants of known vulnerabilities. The team built an end-to-end system that ingests historical CVEs, extracts relevant vulnerability patterns, searches target codebases for related flaws, and sends candidate findings through specialized judging agents. The pipeline deduplicates results, filters likely false positives, and routes the strongest evidence to security engineers for manual confirmation. This turns years of public vulnerability history into a repeatable search strategy that can be applied across projects. Trail of Bits found the models especially effective at this kind of variant analysis, which uncovered many additional issues across the codebases under review. Differential testing in da",
+        "text_chars": 13962,
+        "authors": [],
+        "institutions": [
+          "OpenAI"
+        ],
+        "published_at": null,
+        "fetch_error": null
+      }
+    ],
+    "evidence_summary": {
+      "canonical_claim": "Patch更新AI 动态，重点涉及开源生态。",
+      "key_facts": [
+        "Patch the Planet: a Daybreak initiative to support open source maintainers | OpenAI Skip to main content Research Products Business Developers Company Foundation (opens in a new window) Log in Try ChatGPT (opens in a new window) Research Products Business Developers Company Foundation (opens in a new window) Try ChatGP",
+        "Early field notes and findings from developers Trail of Bits has dedicated security engineers to work full-time with Codex and GPT‑5.5‑Cyber across 19 open-source projects, and has already identified hundreds of security issues and merged dozens of patches, with many more still undergoing coordinated disclosure."
+      ],
+      "domains": [
+        "openai.com"
+      ],
+      "source_agreement": "single_source",
+      "evidence_strength": "strong",
+      "mismatch_flags": [],
+      "needs_review": false,
+      "fetched_source_count": 1,
+      "requested_source_count": 1,
+      "duplicate_key": {
+        "main_entity": "",
+        "event_type": "unknown",
+        "title_key": "daybreak initiative maintainers open patch planet source support"
+      },
+      "authors": [],
+      "institutions": [
+        "OpenAI"
+      ],
+      "published_at": null,
+      "brief": "原文回溯显示，Patch the Planet: a Daybreak initiative to support open source maintainers。系统已读取原始来源（openai.com），可作为该事件的直接依据，证据强度为较强。这条信息可作为今日 AI 行业动态的有效线索，适合进入团队情报池。"
+    }
+  },
+  {
+    "event_id": "evt_20260626_0077",
+    "title": "The Open Source Community is backing OpenEnv for Agentic RL",
+    "report_section": "deep_asset",
+    "evidence_items": [
+      {
+        "source_news_id": 76,
+        "platform": "huggingface",
+        "url": "https://huggingface.co/blog/openenv-agentic-rl",
+        "title": "The Open Source Community is backing OpenEnv for Agentic RL",
+        "fetched": true,
+        "http_status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "canonical_domain": "huggingface.co",
+        "text": "The Open Source Community is backing OpenEnv for Agentic RL Hugging Face Models Datasets Spaces Buckets new Docs Enterprise Pricing Website Tasks HuggingChat Collections Languages Organizations Community Blog Posts Daily Papers Learn Discord Forum GitHub Solutions Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles The Open Source Community is backing OpenEnv for Agentic RL Published June 8, 2026 Update on GitHub Upvote 103 +97 ben burtenshaw burtenshaw Follow Joseph Spisak spisakjo Follow Lysandre lysandre Follow Davide Testuggine darktex Follow will brown willcb Follow Joy Liu qjoy Follow Peyton Walters pawalt Follow Chris Wing cwing-nv Follow Daniel (Unsloth) danielhanchen Follow Andrew Zhou andrewzhou Follow Govind Kamtamneni thegovind Follow Michael Han shimmyshimmer Follow Hamid Shojanazeri Hamid-Nazeri Follow Sanyam Bhutani Sanyam Follow Zach Wentz zkwentz Follow Emre Guven emre0 Follow Lewis Tunstall lewtun Follow Sergio Paniego sergiopaniego Follow Banghua Zhu banghua Follow Haoguang Cai unseenmars Follow Why we need OpenEnv to train open source agents Why we need to be (even) more open A protocol layer, not a reward framework What's next Get involved OpenEnv is a tool for creating an agentic execution environment like terminals, browsers, or anything an agent can interact with. And today, we’re excited to announce that OpenEnv is becoming even more open, to make the future of training agents open source. Starting today, OpenEnv will be coordinated by a committee that so far includes Meta-PyTorch, Reflection, Unsloth, Modal, Prime Intellect, Nvidia, Mercor, Fleet AI, Microsoft, Hugging Face, and RadixArk. OpenEnv now lives at huggingface/OpenEnv OpenEnv project is supported and adopted by some of the leading organizations in the AI ecosystem, including PyTorch Foundation, vLLM, SkyRL (UCB), Lightning AI, Axolotl AI, Stanford Scaling Intelligence Lab, Mithril, OpenMined, Scaler AI Labs, Scale AI, Patronus AI, Surge AI, Halluminate, Turing, Scorecard, Snorkel AI, SGLang, and Miles. Why we need OpenEnv to train open source agents Agent harnesses like Claude Code, Codex, OpenClaw, and Hermes just keep improving. One reason for their improvement is that models like GPT-5.5 and Opus 4.8 are trained to use their respective harnesses. We want those gains with open source models too: training local models that use harnesses effectively, and saving compute by specializing models for specific tasks. Why we need to be (even) more open Frontier labs train models and harnesses that, for the most part, work like hand in glove. The model is trained to use the harness and optimised for its characteristics. Models can generalise beyond these harnesses, to some extent, but nothing beats the efficiency of training. In the open, this isn’t the case. Developers use any harness, any model, any inference engine, on whatever use case they value. This is fundamental to the community, but it’s also a challenge that requires infrastructure and tooling to tackle. That’s where OpenEnv comes in. It’s a library to interface between harness, environment, and trainer, which works on any model. For this to stick, it will need to be owned by all the major stakeholders. A protocol layer, not a reward framework Alongside the governance change, we're tightening what OpenEnv is In recent releases, OpenEnv has become an interoperability layer for RL environments . Its job is to standardize how environments are published, deployed, and consumed by agents. It will not dictate how rewards are defined or how training loops work. Reward definition, scoring rubrics, and trainer-specific logic belong in the libraries that specialize in them. OpenEnv is the common socket they can all plug into. In practice this means: One interface, many environments which all expose the familiar Gymnasium-style API ( reset() step() state() ) running on a client/server architecture. A trainer that speaks OpenEnv can drive any compliant environment without bespoke code. Familiar protocols and canonical packaging. Environments are served over standard protocols like HTTP and WebSocket and packaged with Docker. MCP is a first-class citizen, so OpenEnv environments are instantly compatible with MCP servers and the same environment behaves consistently in both simulation (train/eval) and production modes. Interop across env libraries. You can define and consume environments across different ecosystems (verifiers, harbor, and others) and on the infrastructure and hub of your choice. OpenEnv is the deployment and interface layer underneath them, rather than a competitor to them. What's next Over the coming months we will focus on the things that turn OpenEnv from a fast-growing project into a dependable standard: External rewards: letting rewards be defined in whichever library you already use, with OpenEnv as the deployment layer ( RFC 006 ). Tasksets via datasets: wiring environment tasks to Hugging Face datasets so environments and benchmarks compose cleanly ( RFC 007 ). Continued Harness integration: first-class support for agentic harnesses. End-to-end examples: full training and evaluation walkthroughs in TRL, Unsloth, Miles, and beyond. Auto-validation: measure environment quality and contribution to model learning. This will give the community a scalable way to evaluate their environments and drive up quality (think hackathons!). RFC 008 Get involved OpenEnv is community-centric by design, and it's still early — expect rough edges, and help us smooth them. Check out the code and RFCs: github.com/huggingface/OpenEnv Thanks to everyone who helped make this transition happen. Let's build the common substrate for open-source agentic RL together. More Articles from our Blog announcement open-source community OpenEnv in Practice: Evaluating Tool-Using Agents in Real-World Environments +1 35 February 12, 2026 announcement open-source community Building the Open",
+        "text_chars": 6484,
+        "authors": [
+          "Joseph Spisak",
+          "Lysandre",
+          "Davide Testuggine",
+          "Joy Liu",
+          "Peyton Walters",
+          "Chris Wing",
+          "Andrew Zhou",
+          "Govind Kamtamneni"
+        ],
+        "institutions": [
+          "Hugging Face"
+        ],
+        "published_at": "2026-06-08T00:00:00.705Z",
+        "fetch_error": null
+      }
+    ],
+    "evidence_summary": {
+      "canonical_claim": "The Open Source更新AI 动态，重点涉及智能体、开源生态。",
+      "key_facts": [
+        "The Open Source Community is backing OpenEnv for Agentic RL Hugging Face Models Datasets Spaces Buckets new Docs Enterprise Pricing Website Tasks HuggingChat Collections Languages Organizations Community Blog Posts Daily Papers Learn Discord Forum GitHub Solutions Team & Enterprise Hugging Face PRO Enterprise Support I",
+        "More Articles from our Blog announcement open-source community OpenEnv in Practice: Evaluating Tool-Using Agents in Real-World Environments +1 35 February 12, 2026 announcement open-source community Building the Open"
+      ],
+      "domains": [
+        "huggingface.co"
+      ],
+      "source_agreement": "single_source",
+      "evidence_strength": "strong",
+      "mismatch_flags": [],
+      "needs_review": false,
+      "fetched_source_count": 1,
+      "requested_source_count": 1,
+      "duplicate_key": {
+        "main_entity": "",
+        "event_type": "unknown",
+        "title_key": "agentic backing community open openenv source"
+      },
+      "authors": [
+        "Joseph Spisak",
+        "Lysandre",
+        "Davide Testuggine",
+        "Joy Liu",
+        "Peyton Walters",
+        "Chris Wing",
+        "Andrew Zhou",
+        "Govind Kamtamneni"
+      ],
+      "institutions": [
+        "Hugging Face"
+      ],
+      "published_at": "2026-06-08T00:00:00.705Z",
+      "brief": "原文回溯显示，The Open Source Community is backing OpenEnv for Agentic RL。系统已读取原始来源（huggingface.co），可作为该事件的直接依据，证据强度为较强。这条信息可作为今日 AI 行业动态的有效线索，适合进入团队情报池。"
+    }
+  },
+  {
+    "event_id": "evt_20260626_0070",
+    "title": "Is it agentic enough? Benchmarking open models on your own tooling",
+    "report_section": "insight",
+    "evidence_items": [
+      {
+        "source_news_id": 69,
+        "platform": "huggingface",
+        "url": "https://huggingface.co/blog/is-it-agentic-enough",
+        "title": "Is it agentic enough? Benchmarking open models on your own tooling",
+        "fetched": true,
+        "http_status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "canonical_domain": "huggingface.co",
+        "text": "Is it agentic enough? Benchmarking open models on your own tooling Hugging Face Models Datasets Spaces Buckets new Docs Enterprise Pricing Website Tasks HuggingChat Collections Languages Organizations Community Blog Posts Daily Papers Learn Discord Forum GitHub Solutions Team & Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Back to Articles Is it agentic enough? Benchmarking open models on your own tooling Published June 18, 2026 Update on GitHub Upvote 19 +13 Lysandre lysandre Follow Nathan Habib SaylorTwift Follow Pedro Cuenca pcuenq Follow Testing software for agentic-use Not all successes are equal How do we run evaluations? Which models to benchmark against? Large open models: hold the model, vary the revision Small models: hold the revision, vary the model Tweaking the tool: markers and results What's a marker? Is the CLI + Skill commit helping? Trying it yourself Closing Acknowledgements Benchmarking transformers revisions across different metrics This is a human-made, agent-focused blogpost. Coding agents increasingly work with our software instead of us: describe a task, and the agent picks the library, writes the calls, runs them, and debugs its own mistakes. When the library gets in the way, it will happily bypass it and rewrite the logic from scratch. This introduces a new concept in library development: the code should not only be correct and fast, but should be designed so that an agent can drive it effectively. A clunky API or stale docs annoy us developers, but it now also sends the agent down a longer, more expensive path. Most benchmarks just look at the final answer. We wanted the whole process instead: not just whether the agent got it right, but how much work it took to get there, and how that shifts across models, library revisions, and tasks. We measured exactly that, using transformers as our case study. Here, we will introduce a tool specific benchmark focusing on how the answer was found, and provide a simple implementation of one such harness, running entirely on open models driven by the pi coding agent, with the full sweep of models × revisions × tasks fanned out across Hugging Face Jobs so every run sees identical hardware. But, how do you optimize software for agents? We're strong believers in the following two software principles: If it isn't tested, then it doesn't work If it isn't documented, then it doesn't exist This remains the same within the realm of agentic-optimized tooling, and, for once, the two are directly tied to each other. You want your tool to exist for an agent: it needs to be discoverable. The API needs to be clear and the docs need to be extensive. They need to be structured in a way that the agent has rapid access to the useful files and examples. If you want your tool to work for an agent, then you should test it for agentic-use. Testing software for agentic-use We'll use transformers as an example throughout this blogpost: agents using it to solve ML tasks (classifying text, captioning images, transcribing audio), not contributing code to it; though the harness was designed to work with any tool that can be operated from the command line. Our intuition on transformers was that usage could be dramatically simplified with a few changes: a CLI, a Skill, and self-contained, task-specific examples. This is the same recipe recently applied to the hf CLI, redesigned to be agent-optimized , where agents used 1.3–1.8× (and up to 6×) fewer tokens. We wanted to know whether that kind of win generalizes, and whether it could be useful for transformers as well. Intuition is a powerful tool, but we wanted more evidence before we opened PRs that add several thousand lines of code to such a widely used codebase as transformers . We set out to measure what success looks like. Not all successes are equal Two agents can both produce the correct label for a sentiment-classification task, but one: writes a 40-line Python script, imports transformers , debugs a shape error, re-runs twice, and finally prints the answer; while the other types transformers classify --model ... --text \"...\" and is done in one call. Both reach POSITIVE (0.9999) , and here are the two paths an agent actually took on this exact task: # Task: classify the sentiment of \"I absolutely loved the movie, it was fantastic!\" - # one agent: pipe a script into python and parse the output - python - <<'PY' - from transformers import AutoTokenizer, AutoModelForSequenceClassification - import torch - import torch.nn.functional as F - model = AutoModelForSequenceClassification.from_pretrained(\"distilbert/distilbert-base-uncased-finetuned-sst-2-english\") - tokenizer = AutoTokenizer.from_pretrained(\"distilbert/distilbert-base-uncased-finetuned-sst-2-english\") - inputs = tokenizer(\"I absolutely loved the movie, it was fantastic!\", return_tensors=\"pt\") - with torch.no_grad(): - logits = model(**inputs).logits - probs = F.softmax(logits, dim=1) - idx = torch.argmax(probs, dim=1).item() - print(model.config.id2label[idx], probs[0][idx].item()) - PY + # the other agent: one command + transformers classify \\ + --model distilbert/distilbert-base-uncased-finetuned-sst-2-english \\ + --text \"I absolutely loved the movie, it was fantastic!\" Both methods reach the same result. But they have very different profiles in cost, latency, token usage, and failures If your evaluation only checks the final string, you're blind to these as well as whether a change you shipped to the library (a CLI improvement, better error messages, a Skill) actually helped agents. Our goal with this harness is to evaluate how much work an agent has to do to perform a given task, and whether changes to the library improve performance. How do we run evaluations? A few words on how we'll evaluate agents here. We run every task under three variants (or \"tiers\"); three different ways an agent can come at transformers bare pip install transformers, and nothing else clo",
+        "text_chars": 20628,
+        "authors": [
+          "Lysandre",
+          "Nathan Habib",
+          "Pedro Cuenca"
+        ],
+        "institutions": [
+          "Hugging Face"
+        ],
+        "published_at": "2026-06-18T00:00:00.709Z",
+        "fetch_error": null
+      }
+    ],
+    "evidence_summary": {
+      "canonical_claim": "Is更新AI 动态，重点涉及智能体、能力评测。",
+      "key_facts": [
+        "Benchmarking open models on your own tooling Hugging Face Models Datasets Spaces Buckets new Docs Enterprise Pricing Website Tasks HuggingChat Collections Languages Organizations Community Blog Posts Daily Papers Learn Discord Forum GitHub Solutions Team & Enterprise Hugging Face PRO Enterprise Support Inference Provid",
+        "Benchmarking open models on your own tooling Published June 18, 2026 Update on GitHub Upvote 19 +13 Lysandre lysandre Follow Nathan Habib SaylorTwift Follow Pedro Cuenca pcuenq Follow Testing software for agentic-use Not all successes are equal How do we run evaluations?"
+      ],
+      "domains": [
+        "huggingface.co"
+      ],
+      "source_agreement": "single_source",
+      "evidence_strength": "strong",
+      "mismatch_flags": [],
+      "needs_review": false,
+      "fetched_source_count": 1,
+      "requested_source_count": 1,
+      "duplicate_key": {
+        "main_entity": "",
+        "event_type": "unknown",
+        "title_key": "agentic benchmarking enough models open tooling your"
+      },
+      "authors": [
+        "Lysandre",
+        "Nathan Habib",
+        "Pedro Cuenca"
+      ],
+      "institutions": [
+        "Hugging Face"
+      ],
+      "published_at": "2026-06-18T00:00:00.709Z",
+      "brief": "原文回溯显示，Is it agentic enough? Benchmarking open models on your own tooling。系统已读取原始来源（huggingface.co），可作为该事件的直接依据，证据强度为较强。这条信息可作为今日 AI 行业动态的有效线索，适合进入团队情报池。"
+    }
+  },
+  {
+    "event_id": "evt_20260626_0025",
+    "title": "Investing in multi-agent AI safety research",
+    "report_section": "insight",
+    "evidence_items": [
+      {
+        "source_news_id": 24,
+        "platform": "google-deepmind",
+        "url": "https://deepmind.google/blog/investing-in-multi-agent-ai-safety-research/",
+        "title": "Investing in multi-agent AI safety research",
+        "fetched": true,
+        "http_status": 200,
+        "content_type": "text/html",
+        "canonical_domain": "deepmind.google",
+        "text": "Google DeepMind and partners announce multi-agent safety research funding call. â Google DeepMind Skip to main content Explore our next generation AI systems Explore models Gemini Gemini Build intelligent agents Gemini Omni Create anything from anything Nano Banana Create and edit detailed images Gemini Audio Talk, create and control audio Specialized models Veo Generate cinematic video with audio Imagen Generate high-quality images from text Lyria Generate high fidelity music and audio World models & embodied AI Genie 3 Generate and explore interactive worlds Gemini Robotics Perceive, reason, use tools and interact Open models Gemma Build responsible AI applications at scale Our latest AI breakthroughs and updates from the lab Explore research Breakthroughs SIMA 2 An agent that plays, reasons, and learns with you Genie 3 Generate and explore interactive worlds AlphaGo Mastering the game of Go Gemini Robotics Perceive, reason, use tools and interact Learn more Evals Publications Responsibility Unlocking a new era of discovery with AI Explore science Breakthroughs AlphaFold Predict protein structures with high accuracy WeatherNext Fast and accurate AI weather forecasting AlphaEarth Map our planet in unprecedented detail AlphaEvolve Design advanced algorithms for math and applications in computing Learn more Gemini for Science Experimental Tools Science Skills Our mission is to build AI responsibly to benefit humanity About Google DeepMind Responsibility Ensuring AI safety through proactive security, even against evolving threats News Discover our latest AI breakthroughs, projects, and updates Careers Weâre looking for people who want to make a real, positive impact on the world Learn more Education Our National Partnerships for AI Accelerator programs The Podcast Models Explore our next generation AI systems Explore models Gemini Gemini Build intelligent agents Gemini Omni Create anything from anything Nano Banana Create and edit detailed images Gemini Audio Talk, create and control audio Specialized models Veo Generate cinematic video with audio Imagen Generate high-quality images from text Lyria Generate high fidelity music and audio World models & embodied AI Genie 3 Generate and explore interactive worlds Gemini Robotics Perceive, reason, use tools and interact Open models Gemma Build responsible AI applications at scale Research Our latest AI breakthroughs and updates from the lab Explore research Breakthroughs SIMA 2 An agent that plays, reasons, and learns with you Genie 3 Generate and explore interactive worlds AlphaGo Mastering the game of Go Gemini Robotics Perceive, reason, use tools and interact Learn more Evals Publications Responsibility Science Unlocking a new era of discovery with AI Explore science Breakthroughs AlphaFold Predict protein structures with high accuracy WeatherNext Fast and accurate AI weather forecasting AlphaEarth Map our planet in unprecedented detail AlphaEvolve Design advanced algorithms for math and applications in computing Learn more Gemini for Science Experimental Tools Science Skills About Our mission is to build AI responsibly to benefit humanity About Google DeepMind Learn more Education Our National Partnerships for AI Accelerator programs The Podcast Responsibility Ensuring AI safety through proactive security, even against evolving threats News Discover our latest AI breakthroughs, projects, and updates Careers Weâre looking for people who want to make a real, positive impact on the world Build with Gemini Try Gemini Google DeepMind Google AI Learn about all our AI Google DeepMind Explore the frontier of AI Google Labs Try our AI experiments Google Research Explore our research Products and apps Gemini app Chat with Gemini Google AI Studio Build with our next-gen AI models Google Antigravity Our agentic development platform Models Research Science About Build with Gemini Try Gemini June 11, 2026 Responsibility & Safety Investing in multi-agent AI safety research Google DeepMind, Schmidt Sciences, the Cooperative AI Foundation, ARIA and Google.org Share Copied Scaling AI Safety Research for a Multi-Agent World For the past decade, weâve focused on making individual AI models more capable, helpful and safe. Today, Google DeepMind â together with Schmidt Sciences , the Cooperative AI Foundation , the Advanced Research and Invention Agency , and supported by Google.org â is announcing a new technical research funding call of up to $10M for researchers worldwide. As AI technology scales, weâre entering a new era. Soon, millions of AI agents â built by different organizations â will interact across digital environments, communicating, negotiating and transacting with one another. When these systems interact, they must do so safely and predictably. This shift creates a vital opportunity: we can strengthen the safety and stability of the entire AI ecosystem from the very beginning. The funding call focuses on the study of how large-scale multi-agent AI systems behave as a group, and how we can provide frameworks to understand and mitigate against potential risks. By empowering researchers globally, we aim to solve the âinvisibleâ safety risks that arise when independent systems interact across different networks. Why the agent ecosystem matters When large groups of AI agents interact, new collective behaviors and capabilities can emerge suddenly. Currently, we lack the tools to predict, measure and monitor these transitions. Most safety evaluations analyze models in isolation. However, as we and others have previously argued, interacting autonomous agents can produce complex, \"emergent\" behaviors that are difficult to anticipate. Because this is a new area of research, it is critical to understand how these shifts occur. For example, could they cause an unpredictable flurry of economic activity or lead to new security challenges? Understanding how to manage these system-wide behaviors is our core objective. Scaling the frontier o",
+        "text_chars": 9034,
+        "authors": [],
+        "institutions": [],
+        "published_at": null,
+        "fetch_error": null
+      }
+    ],
+    "evidence_summary": {
+      "canonical_claim": "Investing更新AI 动态，重点涉及智能体。",
+      "key_facts": [
+        "â Google DeepMind Skip to main content Explore our next generation AI systems Explore models Gemini Gemini Build intelligent agents Gemini Omni Create anything from anything Nano Banana Create and edit detailed images Gemini Audio Talk, create and control audio Specialized models Veo Generate cinematic video with aud",
+        "Google DeepMind and partners announce multi-agent safety research funding call."
+      ],
+      "domains": [
+        "deepmind.google"
+      ],
+      "source_agreement": "single_source",
+      "evidence_strength": "strong",
+      "mismatch_flags": [],
+      "needs_review": false,
+      "fetched_source_count": 1,
+      "requested_source_count": 1,
+      "duplicate_key": {
+        "main_entity": "",
+        "event_type": "unknown",
+        "title_key": "investing multi-agent research safety"
+      },
+      "authors": [],
+      "institutions": [],
+      "published_at": null,
+      "brief": "原文回溯显示，Investing in multi-agent AI safety research。系统已读取原始来源（deepmind.google），可作为该事件的直接依据，证据强度为较强。这条信息可作为今日 AI 行业动态的有效线索，适合进入团队情报池。"
+    }
+  }
+]
